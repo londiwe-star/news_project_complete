@@ -12,7 +12,7 @@ class CustomUserCreationForm(UserCreationForm):
     
     class Meta:
         model = CustomUser
-        fields = ['username', 'email', 'password1', 'password2', 'role', 
+        fields = ['username', 'email', 'password1', 'password2', 'role',
                   'first_name', 'last_name', 'bio', 'profile_picture']
         widgets = {
             'bio': forms.Textarea(attrs={'rows': 3}),
@@ -46,11 +46,18 @@ class ArticleForm(forms.ModelForm):
     def __init__(self, *args, user=None, **kwargs):
         super().__init__(*args, **kwargs)
         
-        # Filter publishers based on journalist's affiliations
+        # Filter publishers based on journalist's affiliations and require selection
         if user and user.role == 'journalist':
-            self.fields['publisher'].queryset = user.affiliated_publishers.all()
+            aff_qs = user.affiliated_publishers.all()
+            if aff_qs.exists():
+                self.fields['publisher'].queryset = aff_qs
+                self.fields['publisher'].help_text = 'Select a publisher or leave blank for independent article'
+            else:
+                # Fallback: allow choosing from all publishers when no affiliations exist
+                from .models import Publisher
+                self.fields['publisher'].queryset = Publisher.objects.all()
+                self.fields['publisher'].help_text = 'No affiliations set; select a publisher (your affiliation will be added) or leave blank for independent article'
             self.fields['publisher'].required = False
-            self.fields['publisher'].help_text = 'Select a publisher or leave blank for independent article'
 
 
 class ArticleApprovalForm(forms.ModelForm):
@@ -62,6 +69,32 @@ class ArticleApprovalForm(forms.ModelForm):
         widgets = {
             'is_approved': forms.CheckboxInput(),
         }
+
+
+class NewsletterForm(forms.ModelForm):
+    """Form for creating/updating newsletters."""
+
+    class Meta:
+        model = Newsletter
+        fields = ['title', 'content', 'publisher']
+        widgets = {
+            'content': forms.Textarea(attrs={'rows': 10}),
+        }
+
+    def __init__(self, *args, user=None, **kwargs):
+        super().__init__(*args, **kwargs)
+
+        # Filter publishers based on journalist's affiliations and make optional
+        if user and user.role == 'journalist':
+            aff_qs = user.affiliated_publishers.all()
+            if aff_qs.exists():
+                self.fields['publisher'].queryset = aff_qs
+                self.fields['publisher'].help_text = 'Select a publisher or leave blank to send independently'
+            else:
+                from .models import Publisher as Pub
+                self.fields['publisher'].queryset = Pub.objects.all()
+                self.fields['publisher'].help_text = 'No affiliations set; select a publisher (your affiliation may be added) or leave blank'
+            self.fields['publisher'].required = False
 
 
 class PublisherForm(forms.ModelForm):

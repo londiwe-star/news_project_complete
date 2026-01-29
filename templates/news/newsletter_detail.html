@@ -1,0 +1,54 @@
+{% extends 'base.html' %}
+
+{% block title %}{{ newsletter.title }} - Newsletter{% endblock %}
+
+{% block content %}
+<h1 style="font-size: 2rem; font-weight: 700; margin-bottom: 0.5rem;">{{ newsletter.title }}</h1>
+<p style="color:#6b7280; margin-bottom: 1rem;">
+  By <a href="{% url 'journalist_profile' newsletter.author.pk %}" style="color:#2563eb;">{{ newsletter.author.get_full_name|default:newsletter.author.username }}</a>
+  {% if newsletter.publisher %}
+    • <a href="{% url 'publisher_detail' newsletter.publisher.pk %}" style="color:#2563eb;">{{ newsletter.publisher.name }}</a>
+  {% else %}
+    • Independent
+  {% endif %}
+  {% if newsletter.is_sent %}
+    • Sent {{ newsletter.sent_at|date:"M d, Y H:i" }}
+  {% else %}
+    • Draft
+  {% endif %}
+</p>
+
+<div style="margin-bottom: 1.5rem;">
+  <div style="white-space: pre-wrap; color:#1f2937;">{{ newsletter.content }}</div>
+</div>
+
+<div style="display:flex; gap:.5rem; flex-wrap:wrap;">
+  {% if user.is_authenticated %}
+    {% if user.role == 'journalist' and user.id == newsletter.author_id %}
+      <a class="btn btn-secondary" href="{% url 'newsletter_update' newsletter.pk %}">Edit</a>
+      <form action="{% url 'newsletter_delete' newsletter.pk %}" method="post" style="display:inline;">
+        {% csrf_token %}
+        <button type="submit" class="btn btn-danger">Delete</button>
+      </form>
+      {% if not newsletter.is_sent %}
+        <form action="{% url 'newsletter_send' newsletter.pk %}" method="post" style="display:inline;">
+          {% csrf_token %}
+          <button type="submit" class="btn btn-primary">Mark as Sent</button>
+        </form>
+      {% endif %}
+    {% elif user.role == 'editor' or user.is_superuser %}
+      <a class="btn btn-secondary" href="{% url 'newsletter_update' newsletter.pk %}">Edit</a>
+      <form action="{% url 'newsletter_delete' newsletter.pk %}" method="post" style="display:inline;">
+        {% csrf_token %}
+        <button type="submit" class="btn btn-danger">Delete</button>
+      </form>
+      {% if not newsletter.is_sent %}
+        <form action="{% url 'newsletter_send' newsletter.pk %}" method="post" style="display:inline;">
+          {% csrf_token %}
+          <button type="submit" class="btn btn-primary">Mark as Sent</button>
+        </form>
+      {% endif %}
+    {% endif %}
+  {% endif %}
+</div>
+{% endblock %}

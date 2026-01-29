@@ -1,0 +1,928 @@
+INFO 2026-01-26 11:04:46,904 autoreload 38974 140465733579264 Watching for file changes with StatReloader
+INFO 2026-01-26 11:06:47,803 basehttp 38974 140465670190784 "GET / HTTP/1.1" 200 6196
+INFO 2026-01-26 11:06:51,600 basehttp 38974 140465670190784 "GET /login/ HTTP/1.1" 200 8879
+INFO 2026-01-26 11:06:57,314 basehttp 38974 140465670190784 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-26 11:06:57,329 basehttp 38974 140465670190784 "GET / HTTP/1.1" 200 6521
+INFO 2026-01-26 11:07:02,034 basehttp 38974 140465670190784 "GET /logout/ HTTP/1.1" 302 0
+INFO 2026-01-26 11:07:02,047 basehttp 38974 140465670190784 "GET /login/ HTTP/1.1" 200 9148
+INFO 2026-01-26 11:07:07,608 basehttp 38974 140465670190784 "POST /login/ HTTP/1.1" 200 9156
+INFO 2026-01-26 11:07:25,287 basehttp 38974 140465670190784 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-26 11:07:25,302 basehttp 38974 140465670190784 "GET / HTTP/1.1" 200 6525
+INFO 2026-01-26 11:08:46,259 autoreload 38974 140465733579264 /home/gloria/Music/news-application-development/news_project/settings.py changed, reloading.
+INFO 2026-01-26 11:08:48,263 autoreload 40680 140156628828672 Watching for file changes with StatReloader
+INFO 2026-01-26 11:12:20,912 autoreload 40680 140156628828672 /home/gloria/Music/news-application-development/news/views.py changed, reloading.
+INFO 2026-01-26 11:12:22,401 autoreload 42262 140119607013888 Watching for file changes with StatReloader
+WARNING 2026-01-26 11:14:27,366 log 42262 140119476532928 Method Not Allowed (GET): /logout/
+WARNING 2026-01-26 11:14:27,368 basehttp 42262 140119476532928 "GET /logout/ HTTP/1.1" 405 0
+WARNING 2026-01-26 11:14:30,106 log 42262 140119476532928 Method Not Allowed (GET): /logout/
+WARNING 2026-01-26 11:14:30,109 basehttp 42262 140119476532928 "GET /logout/ HTTP/1.1" 405 0
+WARNING 2026-01-26 11:14:40,925 log 42262 140119476532928 Method Not Allowed (GET): /logout/
+WARNING 2026-01-26 11:14:40,926 basehttp 42262 140119476532928 "GET /logout/ HTTP/1.1" 405 0
+INFO 2026-01-26 11:15:46,179 autoreload 42262 140119607013888 /home/gloria/Music/news-application-development/news/views.py changed, reloading.
+INFO 2026-01-26 11:15:47,732 autoreload 43655 140327668933120 Watching for file changes with StatReloader
+INFO 2026-01-26 11:16:43,287 autoreload 44037 139963677073920 Watching for file changes with StatReloader
+INFO 2026-01-26 11:16:47,048 basehttp 44037 139963614099136 "GET /logout/ HTTP/1.1" 200 6447
+INFO 2026-01-26 11:16:50,362 basehttp 44037 139963614099136 "POST /logout/ HTTP/1.1" 302 0
+INFO 2026-01-26 11:16:50,382 basehttp 44037 139963614099136 "GET /login/ HTTP/1.1" 200 9148
+INFO 2026-01-26 11:17:05,114 basehttp 44037 139963614099136 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-26 11:17:05,134 basehttp 44037 139963614099136 "GET / HTTP/1.1" 200 6928
+INFO 2026-01-26 11:17:08,566 basehttp 44037 139963614099136 "POST /logout/ HTTP/1.1" 302 0
+INFO 2026-01-26 11:17:08,576 basehttp 44037 139963614099136 "GET /login/ HTTP/1.1" 200 9148
+INFO 2026-01-27 11:31:16,707 autoreload 107789 139964571095552 Watching for file changes with StatReloader
+INFO 2026-01-27 11:31:19,542 basehttp 107789 139964507485888 "GET / HTTP/1.1" 200 6196
+INFO 2026-01-27 11:31:24,599 basehttp 107789 139964507485888 "GET /login/ HTTP/1.1" 200 8879
+INFO 2026-01-27 11:31:36,481 basehttp 107789 139964507485888 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-27 11:31:36,497 basehttp 107789 139964507485888 "GET / HTTP/1.1" 200 6928
+INFO 2026-01-27 11:31:54,651 basehttp 107789 139964507485888 "POST /logout/ HTTP/1.1" 302 0
+INFO 2026-01-27 11:31:54,665 basehttp 107789 139964507485888 "GET /login/ HTTP/1.1" 200 9148
+INFO 2026-01-27 11:31:59,931 basehttp 107789 139964507485888 "GET /register/ HTTP/1.1" 200 14433
+INFO 2026-01-27 11:33:00,657 basehttp 107789 139964507485888 "POST /register/ HTTP/1.1" 200 14749
+INFO 2026-01-27 11:33:40,348 basehttp 107789 139964507485888 "POST /register/ HTTP/1.1" 302 0
+INFO 2026-01-27 11:33:40,364 basehttp 107789 139964507485888 "GET / HTTP/1.1" 200 6956
+INFO 2026-01-27 11:34:06,239 basehttp 107789 139964507485888 "GET /articles/ HTTP/1.1" 200 6196
+INFO 2026-01-27 11:34:08,545 basehttp 107789 139964507485888 "GET /publishers/ HTTP/1.1" 200 6385
+INFO 2026-01-27 11:34:11,132 basehttp 107789 139964507485888 "GET /dashboard/editor/ HTTP/1.1" 200 6864
+INFO 2026-01-27 11:34:41,084 basehttp 107789 139964507485888 "GET /publishers/ HTTP/1.1" 200 6385
+WARNING 2026-01-27 11:34:42,348 log 107789 139964507485888 Forbidden (Permission denied): /publishers/create/
+Traceback (most recent call last):
+  File "/home/gloria/Music/news-application-development/venv/lib/python3.13/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/gloria/Music/news-application-development/venv/lib/python3.13/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/gloria/Music/news-application-development/venv/lib/python3.13/site-packages/django/contrib/auth/decorators.py", line 23, in _wrapper_view
+    return view_func(request, *args, **kwargs)
+  File "/home/gloria/Music/news-application-development/venv/lib/python3.13/site-packages/django/contrib/auth/decorators.py", line 22, in _wrapper_view
+    if test_func(request.user):
+       ~~~~~~~~~^^^^^^^^^^^^^^
+  File "/home/gloria/Music/news-application-development/venv/lib/python3.13/site-packages/django/contrib/auth/decorators.py", line 78, in check_perms
+    raise PermissionDenied
+django.core.exceptions.PermissionDenied
+WARNING 2026-01-27 11:34:42,351 basehttp 107789 139964507485888 "GET /publishers/create/ HTTP/1.1" 403 135
+INFO 2026-01-27 11:34:49,055 basehttp 107789 139964507485888 "POST /logout/ HTTP/1.1" 302 0
+INFO 2026-01-27 11:34:49,063 basehttp 107789 139964507485888 "GET /login/ HTTP/1.1" 200 9148
+INFO 2026-01-27 11:34:52,765 basehttp 107789 139964507485888 "GET /register/ HTTP/1.1" 200 14433
+INFO 2026-01-27 11:35:41,420 basehttp 107789 139964507485888 "POST /register/ HTTP/1.1" 200 14744
+INFO 2026-01-27 11:37:11,009 basehttp 107789 139964507485888 "POST /register/ HTTP/1.1" 302 0
+INFO 2026-01-27 11:37:11,038 basehttp 107789 139964507485888 "GET / HTTP/1.1" 200 7046
+INFO 2026-01-27 11:37:16,840 basehttp 107789 139964507485888 "GET /articles/create/ HTTP/1.1" 200 8139
+INFO 2026-01-27 11:37:19,860 basehttp 107789 139964507485888 "GET /dashboard/journalist/ HTTP/1.1" 200 6522
+INFO 2026-01-27 11:37:21,994 basehttp 107789 139964507485888 "GET /articles/create/ HTTP/1.1" 200 8139
+INFO 2026-01-27 11:37:44,895 basehttp 107789 139964507485888 "POST /articles/create/ HTTP/1.1" 302 0
+INFO 2026-01-27 11:37:44,933 basehttp 107789 139964507485888 "GET /dashboard/journalist/ HTTP/1.1" 200 8427
+INFO 2026-01-27 11:37:58,263 basehttp 107789 139964507485888 "POST /logout/ HTTP/1.1" 302 0
+INFO 2026-01-27 11:37:58,285 basehttp 107789 139964507485888 "GET /login/ HTTP/1.1" 200 9148
+INFO 2026-01-27 11:38:05,892 basehttp 107789 139964507485888 "POST /login/ HTTP/1.1" 200 9152
+INFO 2026-01-27 11:38:12,209 basehttp 107789 139964507485888 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-27 11:38:12,227 basehttp 107789 139964507485888 "GET / HTTP/1.1" 200 6937
+INFO 2026-01-27 11:38:17,351 basehttp 107789 139964507485888 "GET /articles/ HTTP/1.1" 200 6196
+INFO 2026-01-27 11:38:20,712 basehttp 107789 139964507485888 "GET /dashboard/editor/ HTTP/1.1" 200 6864
+INFO 2026-01-27 11:38:25,867 basehttp 107789 139964507485888 "GET /dashboard/editor/ HTTP/1.1" 200 6864
+INFO 2026-01-27 11:38:36,285 basehttp 107789 139964507485888 "GET /publishers/ HTTP/1.1" 200 6385
+WARNING 2026-01-27 11:38:38,263 log 107789 139964507485888 Forbidden (Permission denied): /publishers/create/
+Traceback (most recent call last):
+  File "/home/gloria/Music/news-application-development/venv/lib/python3.13/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/gloria/Music/news-application-development/venv/lib/python3.13/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/gloria/Music/news-application-development/venv/lib/python3.13/site-packages/django/contrib/auth/decorators.py", line 23, in _wrapper_view
+    return view_func(request, *args, **kwargs)
+  File "/home/gloria/Music/news-application-development/venv/lib/python3.13/site-packages/django/contrib/auth/decorators.py", line 22, in _wrapper_view
+    if test_func(request.user):
+       ~~~~~~~~~^^^^^^^^^^^^^^
+  File "/home/gloria/Music/news-application-development/venv/lib/python3.13/site-packages/django/contrib/auth/decorators.py", line 78, in check_perms
+    raise PermissionDenied
+django.core.exceptions.PermissionDenied
+WARNING 2026-01-27 11:38:38,264 basehttp 107789 139964507485888 "GET /publishers/create/ HTTP/1.1" 403 135
+INFO 2026-01-27 11:39:53,956 autoreload 107789 139964571095552 /home/gloria/Music/news-application-development/news/models.py changed, reloading.
+INFO 2026-01-27 11:39:56,563 autoreload 111827 139878382739968 Watching for file changes with StatReloader
+INFO 2026-01-27 11:40:22,796 autoreload 111827 139878382739968 /home/gloria/Music/news-application-development/news/models.py changed, reloading.
+INFO 2026-01-27 11:40:24,166 autoreload 112035 139667582345728 Watching for file changes with StatReloader
+INFO 2026-01-27 11:40:31,878 autoreload 112035 139667582345728 /home/gloria/Music/news-application-development/news/views.py changed, reloading.
+INFO 2026-01-27 11:40:33,020 autoreload 112096 140688317719040 Watching for file changes with StatReloader
+INFO 2026-01-27 11:40:56,304 autoreload 112096 140688317719040 /home/gloria/Music/news-application-development/news/models.py changed, reloading.
+INFO 2026-01-27 11:40:57,592 autoreload 112299 140276763632128 Watching for file changes with StatReloader
+WARNING 2026-01-27 11:44:19,076 log 112299 140276700018368 Forbidden (Permission denied): /publishers/create/
+Traceback (most recent call last):
+  File "/home/gloria/Music/news-application-development/venv/lib/python3.13/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/gloria/Music/news-application-development/venv/lib/python3.13/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/gloria/Music/news-application-development/venv/lib/python3.13/site-packages/django/contrib/auth/decorators.py", line 23, in _wrapper_view
+    return view_func(request, *args, **kwargs)
+  File "/home/gloria/Music/news-application-development/venv/lib/python3.13/site-packages/django/contrib/auth/decorators.py", line 22, in _wrapper_view
+    if test_func(request.user):
+       ~~~~~~~~~^^^^^^^^^^^^^^
+  File "/home/gloria/Music/news-application-development/venv/lib/python3.13/site-packages/django/contrib/auth/decorators.py", line 78, in check_perms
+    raise PermissionDenied
+django.core.exceptions.PermissionDenied
+WARNING 2026-01-27 11:44:19,144 basehttp 112299 140276700018368 "GET /publishers/create/ HTTP/1.1" 403 135
+WARNING 2026-01-27 11:44:23,064 log 112299 140276700018368 Forbidden (Permission denied): /publishers/create/
+Traceback (most recent call last):
+  File "/home/gloria/Music/news-application-development/venv/lib/python3.13/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/gloria/Music/news-application-development/venv/lib/python3.13/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/gloria/Music/news-application-development/venv/lib/python3.13/site-packages/django/contrib/auth/decorators.py", line 23, in _wrapper_view
+    return view_func(request, *args, **kwargs)
+  File "/home/gloria/Music/news-application-development/venv/lib/python3.13/site-packages/django/contrib/auth/decorators.py", line 22, in _wrapper_view
+    if test_func(request.user):
+       ~~~~~~~~~^^^^^^^^^^^^^^
+  File "/home/gloria/Music/news-application-development/venv/lib/python3.13/site-packages/django/contrib/auth/decorators.py", line 78, in check_perms
+    raise PermissionDenied
+django.core.exceptions.PermissionDenied
+WARNING 2026-01-27 11:44:23,069 basehttp 112299 140276700018368 "GET /publishers/create/ HTTP/1.1" 403 135
+INFO 2026-01-27 11:44:28,530 basehttp 112299 140276700018368 "GET /dashboard/editor/ HTTP/1.1" 200 6864
+INFO 2026-01-27 11:44:35,476 basehttp 112299 140276700018368 "GET /dashboard/editor/ HTTP/1.1" 200 6864
+INFO 2026-01-27 11:44:39,243 basehttp 112299 140276700018368 "POST /logout/ HTTP/1.1" 302 0
+INFO 2026-01-27 11:44:39,370 basehttp 112299 140276700018368 "GET /login/ HTTP/1.1" 200 9148
+INFO 2026-01-27 11:44:49,165 basehttp 112299 140276700018368 "POST /login/ HTTP/1.1" 200 9152
+INFO 2026-01-27 11:44:59,115 basehttp 112299 140276700018368 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-27 11:44:59,148 basehttp 112299 140276700018368 "GET / HTTP/1.1" 200 6928
+INFO 2026-01-27 11:45:03,263 basehttp 112299 140276700018368 "GET /publishers/ HTTP/1.1" 200 6288
+INFO 2026-01-27 11:45:05,446 basehttp 112299 140276700018368 "GET /articles/ HTTP/1.1" 200 6187
+INFO 2026-01-27 11:46:58,173 basehttp 112299 140276700018368 "GET /articles/ HTTP/1.1" 200 6187
+WARNING 2026-01-27 11:46:58,758 log 112299 140276700018368 Not Found: /favicon.ico
+INFO 2026-01-27 11:47:01,015 basehttp 112299 140276700018368 "GET /dashboard/reader/ HTTP/1.1" 200 7182
+INFO 2026-01-27 11:47:08,541 basehttp 112299 140276700018368 "GET /publishers/ HTTP/1.1" 200 6288
+INFO 2026-01-27 11:47:12,852 basehttp 112299 140276700018368 "POST /logout/ HTTP/1.1" 302 0
+INFO 2026-01-27 11:47:12,910 basehttp 112299 140276700018368 "GET /login/ HTTP/1.1" 200 9148
+INFO 2026-01-27 11:47:22,089 basehttp 112299 140276700018368 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-27 11:47:22,126 basehttp 112299 140276700018368 "GET / HTTP/1.1" 200 6937
+INFO 2026-01-27 11:47:25,700 basehttp 112299 140276700018368 "GET /dashboard/editor/ HTTP/1.1" 200 6864
+INFO 2026-01-27 11:47:28,738 basehttp 112299 140276700018368 "GET /articles/ HTTP/1.1" 200 6196
+INFO 2026-01-27 11:47:30,812 basehttp 112299 140276700018368 "GET /publishers/ HTTP/1.1" 200 6385
+WARNING 2026-01-27 11:47:32,849 log 112299 140276700018368 Forbidden (Permission denied): /publishers/create/
+Traceback (most recent call last):
+  File "/home/gloria/Music/news-application-development/venv/lib/python3.13/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/gloria/Music/news-application-development/venv/lib/python3.13/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/gloria/Music/news-application-development/venv/lib/python3.13/site-packages/django/contrib/auth/decorators.py", line 23, in _wrapper_view
+    return view_func(request, *args, **kwargs)
+  File "/home/gloria/Music/news-application-development/venv/lib/python3.13/site-packages/django/contrib/auth/decorators.py", line 22, in _wrapper_view
+    if test_func(request.user):
+       ~~~~~~~~~^^^^^^^^^^^^^^
+  File "/home/gloria/Music/news-application-development/venv/lib/python3.13/site-packages/django/contrib/auth/decorators.py", line 78, in check_perms
+    raise PermissionDenied
+django.core.exceptions.PermissionDenied
+WARNING 2026-01-27 11:47:32,871 basehttp 112299 140276700018368 "GET /publishers/create/ HTTP/1.1" 403 135
+WARNING 2026-01-27 11:47:33,433 log 112299 140276700018368 Not Found: /favicon.ico
+INFO 2026-01-27 11:47:37,951 autoreload 112299 140276763632128 /home/gloria/Music/news-application-development/news/forms.py changed, reloading.
+INFO 2026-01-27 11:47:50,411 autoreload 115394 140447591318016 Watching for file changes with StatReloader
+INFO 2026-01-27 11:47:53,669 basehttp 115394 140447527728832 "GET /publishers/ HTTP/1.1" 200 6385
+WARNING 2026-01-27 11:47:54,195 log 115394 140447527728832 Not Found: /favicon.ico
+INFO 2026-01-27 11:48:00,391 basehttp 115394 140447527728832 "GET / HTTP/1.1" 200 6685
+INFO 2026-01-27 11:48:05,028 basehttp 115394 140447527728832 "GET /dashboard/editor/ HTTP/1.1" 200 6864
+INFO 2026-01-27 11:48:07,795 basehttp 115394 140447527728832 "GET /publishers/ HTTP/1.1" 200 6385
+WARNING 2026-01-27 11:48:10,145 log 115394 140447527728832 Forbidden (Permission denied): /publishers/create/
+Traceback (most recent call last):
+  File "/home/gloria/Music/news-application-development/venv/lib/python3.13/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/gloria/Music/news-application-development/venv/lib/python3.13/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/gloria/Music/news-application-development/venv/lib/python3.13/site-packages/django/contrib/auth/decorators.py", line 23, in _wrapper_view
+    return view_func(request, *args, **kwargs)
+  File "/home/gloria/Music/news-application-development/venv/lib/python3.13/site-packages/django/contrib/auth/decorators.py", line 22, in _wrapper_view
+    if test_func(request.user):
+       ~~~~~~~~~^^^^^^^^^^^^^^
+  File "/home/gloria/Music/news-application-development/venv/lib/python3.13/site-packages/django/contrib/auth/decorators.py", line 78, in check_perms
+    raise PermissionDenied
+django.core.exceptions.PermissionDenied
+WARNING 2026-01-27 11:48:10,150 basehttp 115394 140447527728832 "GET /publishers/create/ HTTP/1.1" 403 135
+WARNING 2026-01-27 11:48:28,148 log 115394 140447527728832 Forbidden (Permission denied): /publishers/create/
+Traceback (most recent call last):
+  File "/home/gloria/Music/news-application-development/venv/lib/python3.13/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/gloria/Music/news-application-development/venv/lib/python3.13/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/gloria/Music/news-application-development/venv/lib/python3.13/site-packages/django/contrib/auth/decorators.py", line 23, in _wrapper_view
+    return view_func(request, *args, **kwargs)
+  File "/home/gloria/Music/news-application-development/venv/lib/python3.13/site-packages/django/contrib/auth/decorators.py", line 22, in _wrapper_view
+    if test_func(request.user):
+       ~~~~~~~~~^^^^^^^^^^^^^^
+  File "/home/gloria/Music/news-application-development/venv/lib/python3.13/site-packages/django/contrib/auth/decorators.py", line 78, in check_perms
+    raise PermissionDenied
+django.core.exceptions.PermissionDenied
+WARNING 2026-01-27 11:48:28,151 basehttp 115394 140447527728832 "GET /publishers/create/ HTTP/1.1" 403 135
+INFO 2026-01-27 11:52:32,805 autoreload 117466 139802363404800 Watching for file changes with StatReloader
+WARNING 2026-01-27 11:52:37,471 log 117466 139802300118720 Forbidden (Permission denied): /publishers/create/
+Traceback (most recent call last):
+  File "/home/gloria/Music/news-application-development/venv/lib/python3.13/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/gloria/Music/news-application-development/venv/lib/python3.13/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/gloria/Music/news-application-development/venv/lib/python3.13/site-packages/django/contrib/auth/decorators.py", line 23, in _wrapper_view
+    return view_func(request, *args, **kwargs)
+  File "/home/gloria/Music/news-application-development/venv/lib/python3.13/site-packages/django/contrib/auth/decorators.py", line 22, in _wrapper_view
+    if test_func(request.user):
+       ~~~~~~~~~^^^^^^^^^^^^^^
+  File "/home/gloria/Music/news-application-development/venv/lib/python3.13/site-packages/django/contrib/auth/decorators.py", line 78, in check_perms
+    raise PermissionDenied
+django.core.exceptions.PermissionDenied
+WARNING 2026-01-27 11:52:37,477 basehttp 117466 139802300118720 "GET /publishers/create/ HTTP/1.1" 403 135
+INFO 2026-01-27 11:52:42,004 basehttp 117466 139802300118720 "GET / HTTP/1.1" 200 6685
+INFO 2026-01-27 11:52:46,439 basehttp 117466 139802300118720 "GET /dashboard/editor/ HTTP/1.1" 200 6864
+INFO 2026-01-27 11:52:50,672 basehttp 117466 139802300118720 "GET /publishers/ HTTP/1.1" 200 6385
+WARNING 2026-01-27 11:52:52,689 log 117466 139802300118720 Forbidden (Permission denied): /publishers/create/
+Traceback (most recent call last):
+  File "/home/gloria/Music/news-application-development/venv/lib/python3.13/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/gloria/Music/news-application-development/venv/lib/python3.13/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/gloria/Music/news-application-development/venv/lib/python3.13/site-packages/django/contrib/auth/decorators.py", line 23, in _wrapper_view
+    return view_func(request, *args, **kwargs)
+  File "/home/gloria/Music/news-application-development/venv/lib/python3.13/site-packages/django/contrib/auth/decorators.py", line 22, in _wrapper_view
+    if test_func(request.user):
+       ~~~~~~~~~^^^^^^^^^^^^^^
+  File "/home/gloria/Music/news-application-development/venv/lib/python3.13/site-packages/django/contrib/auth/decorators.py", line 78, in check_perms
+    raise PermissionDenied
+django.core.exceptions.PermissionDenied
+WARNING 2026-01-27 11:52:52,690 basehttp 117466 139802300118720 "GET /publishers/create/ HTTP/1.1" 403 135
+INFO 2026-01-27 11:55:15,905 autoreload 117466 139802363404800 /home/gloria/Music/news-application-development/news_project/urls.py changed, reloading.
+INFO 2026-01-27 11:55:19,373 autoreload 118746 139643310817792 Watching for file changes with StatReloader
+INFO 2026-01-27 11:55:33,615 autoreload 118746 139643310817792 /home/gloria/Music/news-application-development/news_project/urls.py changed, reloading.
+INFO 2026-01-27 11:55:35,019 autoreload 118877 140109828661760 Watching for file changes with StatReloader
+INFO 2026-01-27 11:56:57,145 autoreload 119785 139734377140736 Watching for file changes with StatReloader
+INFO 2026-01-27 11:57:02,148 basehttp 119785 139734313596608 "GET /publishers/ HTTP/1.1" 200 6460
+WARNING 2026-01-27 11:57:02,651 basehttp 119785 139734313596608 "GET /static/favicon.svg HTTP/1.1" 404 1893
+WARNING 2026-01-27 11:57:04,180 log 119785 139734313596608 Forbidden (Permission denied): /publishers/create/
+Traceback (most recent call last):
+  File "/home/gloria/Music/news-application-development/venv/lib/python3.13/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/gloria/Music/news-application-development/venv/lib/python3.13/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/gloria/Music/news-application-development/venv/lib/python3.13/site-packages/django/contrib/auth/decorators.py", line 23, in _wrapper_view
+    return view_func(request, *args, **kwargs)
+  File "/home/gloria/Music/news-application-development/venv/lib/python3.13/site-packages/django/contrib/auth/decorators.py", line 22, in _wrapper_view
+    if test_func(request.user):
+       ~~~~~~~~~^^^^^^^^^^^^^^
+  File "/home/gloria/Music/news-application-development/venv/lib/python3.13/site-packages/django/contrib/auth/decorators.py", line 78, in check_perms
+    raise PermissionDenied
+django.core.exceptions.PermissionDenied
+WARNING 2026-01-27 11:57:04,184 basehttp 119785 139734313596608 "GET /publishers/create/ HTTP/1.1" 403 135
+INFO 2026-01-27 11:58:31,268 autoreload 120786 139897000133120 Watching for file changes with StatReloader
+INFO 2026-01-27 11:58:40,877 basehttp 120786 139896937248448 "GET / HTTP/1.1" 200 6760
+WARNING 2026-01-27 11:58:41,538 basehttp 120786 139896937248448 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 11:58:45,230 basehttp 120786 139896937248448 "POST /logout/ HTTP/1.1" 302 0
+INFO 2026-01-27 11:58:45,262 basehttp 120786 139896937248448 "GET /login/ HTTP/1.1" 200 9223
+WARNING 2026-01-27 11:58:45,687 basehttp 120786 139896937248448 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 11:58:50,844 basehttp 120786 139896937248448 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-27 11:58:50,860 basehttp 120786 139896937248448 "GET / HTTP/1.1" 200 7012
+WARNING 2026-01-27 11:58:51,225 basehttp 120786 139896937248448 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 11:58:53,614 basehttp 120786 139896937248448 "GET /articles/ HTTP/1.1" 200 6271
+WARNING 2026-01-27 11:58:53,931 basehttp 120786 139896937248448 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 11:58:56,125 basehttp 120786 139896937248448 "GET /publishers/ HTTP/1.1" 200 6460
+WARNING 2026-01-27 11:58:56,457 basehttp 120786 139896937248448 "GET /static/favicon.svg HTTP/1.1" 404 1893
+WARNING 2026-01-27 11:58:57,767 log 120786 139896937248448 Forbidden (Permission denied): /publishers/create/
+Traceback (most recent call last):
+  File "/home/gloria/Music/news-application-development/venv/lib/python3.13/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/gloria/Music/news-application-development/venv/lib/python3.13/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/home/gloria/Music/news-application-development/venv/lib/python3.13/site-packages/django/contrib/auth/decorators.py", line 23, in _wrapper_view
+    return view_func(request, *args, **kwargs)
+  File "/home/gloria/Music/news-application-development/venv/lib/python3.13/site-packages/django/contrib/auth/decorators.py", line 22, in _wrapper_view
+    if test_func(request.user):
+       ~~~~~~~~~^^^^^^^^^^^^^^
+  File "/home/gloria/Music/news-application-development/venv/lib/python3.13/site-packages/django/contrib/auth/decorators.py", line 78, in check_perms
+    raise PermissionDenied
+django.core.exceptions.PermissionDenied
+WARNING 2026-01-27 11:58:57,772 basehttp 120786 139896937248448 "GET /publishers/create/ HTTP/1.1" 403 135
+INFO 2026-01-27 11:59:38,291 autoreload 120786 139897000133120 /home/gloria/Music/news-application-development/news/views.py changed, reloading.
+INFO 2026-01-27 11:59:40,003 autoreload 121481 140351714910720 Watching for file changes with StatReloader
+INFO 2026-01-27 12:03:48,600 autoreload 124723 139951771664896 Watching for file changes with StatReloader
+INFO 2026-01-27 12:05:47,921 autoreload 126312 140147460739584 Watching for file changes with StatReloader
+INFO 2026-01-27 12:05:50,962 basehttp 126312 140147328808640 "GET / HTTP/1.1" 200 6760
+WARNING 2026-01-27 12:05:51,700 basehttp 126312 140147328808640 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 12:05:55,808 basehttp 126312 140147328808640 "POST /logout/ HTTP/1.1" 302 0
+INFO 2026-01-27 12:05:55,865 basehttp 126312 140147328808640 "GET /login/ HTTP/1.1" 200 9223
+WARNING 2026-01-27 12:05:56,430 basehttp 126312 140147328808640 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 12:06:06,988 basehttp 126312 140147328808640 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-27 12:06:07,007 basehttp 126312 140147328808640 "GET / HTTP/1.1" 200 7001
+WARNING 2026-01-27 12:06:07,384 basehttp 126312 140147328808640 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 12:06:10,652 basehttp 126312 140147328808640 "GET /publishers/ HTTP/1.1" 200 6362
+WARNING 2026-01-27 12:06:11,039 basehttp 126312 140147328808640 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 12:06:12,921 basehttp 126312 140147328808640 "GET /dashboard/reader/ HTTP/1.1" 200 7256
+WARNING 2026-01-27 12:06:13,374 basehttp 126312 140147328808640 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 12:06:16,901 basehttp 126312 140147328808640 "GET /publishers/ HTTP/1.1" 200 6362
+WARNING 2026-01-27 12:06:17,256 basehttp 126312 140147328808640 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 12:06:19,164 basehttp 126312 140147328808640 "GET /articles/ HTTP/1.1" 200 6261
+WARNING 2026-01-27 12:06:19,486 basehttp 126312 140147328808640 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 12:06:24,709 basehttp 126312 140147328808640 "POST /logout/ HTTP/1.1" 302 0
+INFO 2026-01-27 12:06:24,747 basehttp 126312 140147328808640 "GET /login/ HTTP/1.1" 200 9223
+WARNING 2026-01-27 12:06:25,366 basehttp 126312 140147328808640 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 12:06:31,689 basehttp 126312 140147328808640 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-27 12:06:31,719 basehttp 126312 140147328808640 "GET / HTTP/1.1" 200 7012
+WARNING 2026-01-27 12:06:32,087 basehttp 126312 140147328808640 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 12:06:34,096 basehttp 126312 140147328808640 "GET /publishers/ HTTP/1.1" 200 6460
+WARNING 2026-01-27 12:06:34,559 basehttp 126312 140147328808640 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 12:06:35,995 basehttp 126312 140147328808640 "GET /publishers/create/ HTTP/1.1" 200 7636
+WARNING 2026-01-27 12:06:36,487 basehttp 126312 140147328808640 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 12:07:05,699 basehttp 126312 140147328808640 "POST /publishers/create/ HTTP/1.1" 302 0
+INFO 2026-01-27 12:07:05,744 basehttp 126312 140147328808640 "GET /publishers/1/ HTTP/1.1" 200 7264
+WARNING 2026-01-27 12:07:06,187 basehttp 126312 140147328808640 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 12:07:09,428 basehttp 126312 140147328808640 "GET /articles/ HTTP/1.1" 200 6271
+WARNING 2026-01-27 12:07:09,787 basehttp 126312 140147328808640 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 12:07:11,069 basehttp 126312 140147328808640 "GET /publishers/ HTTP/1.1" 200 7189
+WARNING 2026-01-27 12:07:11,520 basehttp 126312 140147328808640 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 12:07:14,697 basehttp 126312 140147328808640 "POST /logout/ HTTP/1.1" 302 0
+INFO 2026-01-27 12:07:14,765 basehttp 126312 140147328808640 "GET /login/ HTTP/1.1" 200 9223
+WARNING 2026-01-27 12:07:15,406 basehttp 126312 140147328808640 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 12:07:21,866 basehttp 126312 140147328808640 "POST /login/ HTTP/1.1" 200 9227
+WARNING 2026-01-27 12:07:22,242 basehttp 126312 140147328808640 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 12:08:48,033 basehttp 126312 140147328808640 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-27 12:08:48,072 basehttp 126312 140147328808640 "GET / HTTP/1.1" 200 7012
+WARNING 2026-01-27 12:08:48,490 basehttp 126312 140147328808640 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 12:09:21,440 basehttp 126312 140147328808640 "GET /articles/ HTTP/1.1" 200 6271
+WARNING 2026-01-27 12:09:21,732 basehttp 126312 140147328808640 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 12:09:24,368 basehttp 126312 140147328808640 "POST /logout/ HTTP/1.1" 302 0
+INFO 2026-01-27 12:09:24,386 basehttp 126312 140147328808640 "GET /login/ HTTP/1.1" 200 9223
+WARNING 2026-01-27 12:09:24,838 basehttp 126312 140147328808640 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 12:09:30,582 basehttp 126312 140147328808640 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-27 12:09:30,597 basehttp 126312 140147328808640 "GET / HTTP/1.1" 200 7102
+WARNING 2026-01-27 12:09:30,886 basehttp 126312 140147328808640 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 12:09:33,470 basehttp 126312 140147328808640 "GET /dashboard/journalist/ HTTP/1.1" 200 8698
+WARNING 2026-01-27 12:09:33,747 basehttp 126312 140147328808640 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 12:09:37,573 basehttp 126312 140147328808640 "GET /articles/create/ HTTP/1.1" 200 8214
+WARNING 2026-01-27 12:09:37,861 basehttp 126312 140147328808640 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 12:15:54,321 autoreload 126312 140147460739584 /home/gloria/Music/news-application-development/news/forms.py changed, reloading.
+INFO 2026-01-27 12:15:56,216 autoreload 131225 140544422289920 Watching for file changes with StatReloader
+INFO 2026-01-27 12:16:42,977 basehttp 131225 140544359528128 "GET /publishers/ HTTP/1.1" 200 7188
+WARNING 2026-01-27 12:16:43,723 basehttp 131225 140544359528128 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 12:16:47,518 basehttp 131225 140544359528128 "GET /publishers/1/ HTTP/1.1" 200 7072
+WARNING 2026-01-27 12:16:48,330 basehttp 131225 140544359528128 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 12:16:54,967 autoreload 131225 140544422289920 /home/gloria/Music/news-application-development/news/views.py changed, reloading.
+INFO 2026-01-27 12:16:56,874 autoreload 131842 140133307642368 Watching for file changes with StatReloader
+INFO 2026-01-27 12:17:23,815 autoreload 131842 140133307642368 /home/gloria/Music/news-application-development/news/urls.py changed, reloading.
+INFO 2026-01-27 12:17:25,315 autoreload 132079 140473012728320 Watching for file changes with StatReloader
+INFO 2026-01-27 12:17:49,831 autoreload 132079 140473012728320 /home/gloria/Music/news-application-development/news/models.py changed, reloading.
+INFO 2026-01-27 12:17:51,972 autoreload 132338 139907062616576 Watching for file changes with StatReloader
+INFO 2026-01-27 12:20:04,468 basehttp 132338 139906999383744 "GET /articles/ HTTP/1.1" 200 6358
+WARNING 2026-01-27 12:20:04,782 basehttp 132338 139906999383744 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 12:20:07,539 basehttp 132338 139906999383744 "GET /dashboard/journalist/ HTTP/1.1" 200 8223
+WARNING 2026-01-27 12:20:07,955 basehttp 132338 139906999383744 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 12:20:08,624 basehttp 132338 139906999383744 "GET /articles/create/ HTTP/1.1" 200 8203
+WARNING 2026-01-27 12:20:08,977 basehttp 132338 139906999383744 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 12:20:11,746 basehttp 132338 139906999383744 "GET /dashboard/journalist/ HTTP/1.1" 200 8223
+WARNING 2026-01-27 12:20:12,024 basehttp 132338 139906999383744 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 12:20:13,330 basehttp 132338 139906988893888 "GET /articles/create/ HTTP/1.1" 200 8203
+WARNING 2026-01-27 12:20:13,644 basehttp 132338 139906988893888 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 12:20:21,532 basehttp 132338 139906988893888 "GET /articles/create/ HTTP/1.1" 200 8203
+WARNING 2026-01-27 12:20:21,814 basehttp 132338 139906988893888 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 12:20:23,350 basehttp 132338 139906988893888 "GET /articles/create/ HTTP/1.1" 200 8203
+WARNING 2026-01-27 12:20:23,619 basehttp 132338 139906988893888 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 12:20:51,186 autoreload 134129 139843158344192 Watching for file changes with StatReloader
+INFO 2026-01-27 12:20:55,188 basehttp 134129 139843094968000 "GET /articles/create/ HTTP/1.1" 200 8203
+WARNING 2026-01-27 12:20:55,570 basehttp 134129 139843094968000 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 12:20:59,226 basehttp 134129 139843094968000 "POST /logout/ HTTP/1.1" 302 0
+INFO 2026-01-27 12:20:59,245 basehttp 134129 139843094968000 "GET /login/ HTTP/1.1" 200 9223
+WARNING 2026-01-27 12:20:59,650 basehttp 134129 139843094968000 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 12:21:04,654 basehttp 134129 139843084478144 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-27 12:21:04,692 basehttp 134129 139843084478144 "GET / HTTP/1.1" 200 7012
+WARNING 2026-01-27 12:21:05,186 basehttp 134129 139843084478144 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 12:21:07,949 basehttp 134129 139843084478144 "GET /articles/ HTTP/1.1" 200 6271
+WARNING 2026-01-27 12:21:08,342 basehttp 134129 139843084478144 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 12:21:15,824 basehttp 134129 139843084478144 "GET /publishers/ HTTP/1.1" 200 7189
+WARNING 2026-01-27 12:21:16,259 basehttp 134129 139843084478144 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 12:21:20,208 basehttp 134129 139843084478144 "GET /dashboard/editor/ HTTP/1.1" 200 6939
+WARNING 2026-01-27 12:21:20,687 basehttp 134129 139843084478144 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 12:22:59,984 basehttp 134129 139843084478144 "POST /logout/ HTTP/1.1" 302 0
+INFO 2026-01-27 12:23:00,067 basehttp 134129 139843084478144 "GET /login/ HTTP/1.1" 200 9223
+WARNING 2026-01-27 12:23:00,480 basehttp 134129 139843084478144 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 12:23:05,067 basehttp 134129 139843094968000 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-27 12:23:05,089 basehttp 134129 139843094968000 "GET / HTTP/1.1" 200 7102
+WARNING 2026-01-27 12:23:05,388 basehttp 134129 139843094968000 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 12:23:07,392 basehttp 134129 139843094968000 "GET /articles/ HTTP/1.1" 200 6358
+WARNING 2026-01-27 12:23:07,732 basehttp 134129 139843094968000 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 12:23:13,081 basehttp 134129 139843094968000 "GET /articles/ HTTP/1.1" 200 6358
+WARNING 2026-01-27 12:23:13,553 basehttp 134129 139843094968000 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 12:23:14,009 basehttp 134129 139843094968000 "GET /articles/create/ HTTP/1.1" 200 8203
+WARNING 2026-01-27 12:23:14,301 basehttp 134129 139843084478144 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 12:23:43,381 basehttp 134129 139843094968000 "POST /logout/ HTTP/1.1" 302 0
+INFO 2026-01-27 12:23:43,425 basehttp 134129 139843094968000 "GET /login/ HTTP/1.1" 200 9223
+WARNING 2026-01-27 12:23:44,220 basehttp 134129 139843094968000 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 12:23:49,337 basehttp 134129 139843094968000 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-27 12:23:49,363 basehttp 134129 139843094968000 "GET / HTTP/1.1" 200 7012
+WARNING 2026-01-27 12:23:49,935 basehttp 134129 139843094968000 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 12:23:53,003 basehttp 134129 139843094968000 "GET /dashboard/editor/ HTTP/1.1" 200 6939
+WARNING 2026-01-27 12:23:53,528 basehttp 134129 139843094968000 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 12:23:55,613 basehttp 134129 139843094968000 "GET /publishers/ HTTP/1.1" 200 7189
+WARNING 2026-01-27 12:23:56,138 basehttp 134129 139843094968000 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 12:23:58,021 basehttp 134129 139843094968000 "GET /publishers/create/ HTTP/1.1" 200 7636
+WARNING 2026-01-27 12:23:58,652 basehttp 134129 139843094968000 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 12:24:12,233 basehttp 134129 139843094968000 "POST /publishers/create/ HTTP/1.1" 302 0
+INFO 2026-01-27 12:24:12,276 basehttp 134129 139843094968000 "GET /publishers/2/ HTTP/1.1" 200 7263
+WARNING 2026-01-27 12:24:12,626 basehttp 134129 139843094968000 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 12:24:17,715 basehttp 134129 139843094968000 "GET /articles/ HTTP/1.1" 200 6271
+WARNING 2026-01-27 12:24:18,061 basehttp 134129 139843094968000 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 12:24:19,520 basehttp 134129 139843094968000 "GET /publishers/ HTTP/1.1" 200 7880
+WARNING 2026-01-27 12:24:19,948 basehttp 134129 139843094968000 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 12:24:23,156 basehttp 134129 139843094968000 "GET /dashboard/editor/ HTTP/1.1" 200 6939
+WARNING 2026-01-27 12:24:23,595 basehttp 134129 139843094968000 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 12:24:25,589 basehttp 134129 139843094968000 "POST /logout/ HTTP/1.1" 302 0
+INFO 2026-01-27 12:24:25,611 basehttp 134129 139843094968000 "GET /login/ HTTP/1.1" 200 9223
+WARNING 2026-01-27 12:24:25,980 basehttp 134129 139843094968000 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 12:24:29,847 basehttp 134129 139843094968000 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-27 12:24:29,867 basehttp 134129 139843094968000 "GET / HTTP/1.1" 200 7102
+WARNING 2026-01-27 12:24:30,204 basehttp 134129 139843094968000 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 12:24:47,275 basehttp 134129 139843094968000 "GET /publishers/ HTTP/1.1" 200 7879
+WARNING 2026-01-27 12:24:47,657 basehttp 134129 139843094968000 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 12:24:49,282 basehttp 134129 139843094968000 "GET /dashboard/journalist/ HTTP/1.1" 200 8223
+WARNING 2026-01-27 12:24:49,754 basehttp 134129 139843094968000 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 12:24:51,583 basehttp 134129 139843094968000 "GET /articles/1/edit/ HTTP/1.1" 200 8227
+WARNING 2026-01-27 12:24:51,958 basehttp 134129 139843094968000 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 12:25:02,899 basehttp 134129 139843094968000 "GET /dashboard/journalist/ HTTP/1.1" 200 8223
+WARNING 2026-01-27 12:25:03,356 basehttp 134129 139843094968000 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 12:25:06,800 basehttp 134129 139843094968000 "GET /articles/1/ HTTP/1.1" 302 0
+INFO 2026-01-27 12:25:06,852 basehttp 134129 139843094968000 "GET /articles/ HTTP/1.1" 200 6617
+WARNING 2026-01-27 12:25:07,208 basehttp 134129 139843094968000 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 12:25:10,452 basehttp 134129 139843094968000 "GET /articles/create/ HTTP/1.1" 200 8203
+WARNING 2026-01-27 12:25:10,796 basehttp 134129 139843094968000 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 12:28:02,943 autoreload 134129 139843158344192 /home/gloria/Music/news-application-development/news/forms.py changed, reloading.
+INFO 2026-01-27 12:28:05,366 autoreload 137849 140594115924480 Watching for file changes with StatReloader
+INFO 2026-01-27 12:28:49,274 autoreload 137849 140594115924480 /home/gloria/Music/news-application-development/news/views.py changed, reloading.
+INFO 2026-01-27 12:28:50,937 autoreload 138251 139865507230208 Watching for file changes with StatReloader
+INFO 2026-01-27 12:28:57,998 autoreload 138251 139865507230208 /home/gloria/Music/news-application-development/news/urls.py changed, reloading.
+INFO 2026-01-27 12:29:00,746 autoreload 138387 140257900917248 Watching for file changes with StatReloader
+INFO 2026-01-27 12:31:51,395 basehttp 138387 140257838233280 "GET /articles/create/ HTTP/1.1" 200 8518
+WARNING 2026-01-27 12:31:52,248 basehttp 138387 140257838233280 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 12:32:06,024 basehttp 138387 140257838233280 "POST /articles/create/ HTTP/1.1" 302 0
+INFO 2026-01-27 12:32:06,086 basehttp 138387 140257838233280 "GET /dashboard/journalist/ HTTP/1.1" 200 10273
+WARNING 2026-01-27 12:32:06,626 basehttp 138387 140257838233280 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 12:32:10,069 autoreload 138387 140257900917248 /home/gloria/Music/news-application-development/news/views.py changed, reloading.
+INFO 2026-01-27 12:32:13,343 autoreload 139881 140156440347136 Watching for file changes with StatReloader
+INFO 2026-01-27 12:34:12,255 basehttp 139881 140156376970944 "POST /logout/ HTTP/1.1" 302 0
+INFO 2026-01-27 12:34:12,343 basehttp 139881 140156376970944 "GET /login/ HTTP/1.1" 200 9223
+WARNING 2026-01-27 12:34:12,804 basehttp 139881 140156376970944 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 12:34:19,169 basehttp 139881 140156376970944 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-27 12:34:19,217 basehttp 139881 140156376970944 "GET / HTTP/1.1" 200 7012
+WARNING 2026-01-27 12:34:19,555 basehttp 139881 140156376970944 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 12:34:21,418 basehttp 139881 140156376970944 "GET /dashboard/editor/ HTTP/1.1" 200 7158
+WARNING 2026-01-27 12:34:21,817 basehttp 139881 140156376970944 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 12:34:24,562 basehttp 139881 140156376970944 "GET /dashboard/editor/manage-users/ HTTP/1.1" 200 19170
+WARNING 2026-01-27 12:34:25,004 basehttp 139881 140156376970944 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 12:34:32,159 basehttp 139881 140156376970944 "POST /dashboard/editor/manage-users/ HTTP/1.1" 302 0
+INFO 2026-01-27 12:34:32,194 basehttp 139881 140156376970944 "GET /dashboard/editor/manage-users/ HTTP/1.1" 200 19437
+WARNING 2026-01-27 12:34:32,469 basehttp 139881 140156376970944 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 12:35:20,285 basehttp 139881 140156376970944 "GET /publishers/ HTTP/1.1" 200 7880
+WARNING 2026-01-27 12:35:20,603 basehttp 139881 140156376970944 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 12:35:23,274 basehttp 139881 140156376970944 "GET /articles/ HTTP/1.1" 200 6271
+WARNING 2026-01-27 12:35:23,599 basehttp 139881 140156376970944 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 12:35:25,557 basehttp 139881 140156376970944 "GET /articles/ HTTP/1.1" 200 6271
+WARNING 2026-01-27 12:35:25,827 basehttp 139881 140156376970944 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 12:35:28,669 basehttp 139881 140156376970944 "GET /dashboard/editor/ HTTP/1.1" 200 7158
+WARNING 2026-01-27 12:35:28,967 basehttp 139881 140156376970944 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 12:35:34,815 basehttp 139881 140156376970944 "GET /publishers/ HTTP/1.1" 200 7880
+WARNING 2026-01-27 12:35:35,164 basehttp 139881 140156376970944 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 12:35:37,175 basehttp 139881 140156376970944 "GET /dashboard/editor/ HTTP/1.1" 200 7158
+WARNING 2026-01-27 12:35:37,463 basehttp 139881 140156376970944 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 12:35:40,090 basehttp 139881 140156376970944 "GET /articles/ HTTP/1.1" 200 6271
+WARNING 2026-01-27 12:35:40,389 basehttp 139881 140156376970944 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 12:35:48,095 basehttp 139881 140156376970944 "GET /dashboard/editor/ HTTP/1.1" 200 7158
+WARNING 2026-01-27 12:35:48,388 basehttp 139881 140156376970944 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 12:35:52,026 basehttp 139881 140156376970944 "GET /dashboard/editor/ HTTP/1.1" 200 7158
+WARNING 2026-01-27 12:35:52,329 basehttp 139881 140156376970944 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 12:42:53,777 autoreload 139881 140156440347136 /home/gloria/Music/news-application-development/news/views.py changed, reloading.
+INFO 2026-01-27 12:42:56,792 autoreload 144877 140708122636800 Watching for file changes with StatReloader
+INFO 2026-01-27 12:43:10,828 autoreload 144877 140708122636800 /home/gloria/Music/news-application-development/news/urls.py changed, reloading.
+INFO 2026-01-27 12:43:12,547 autoreload 145013 140293328757248 Watching for file changes with StatReloader
+INFO 2026-01-27 12:44:05,195 autoreload 145013 140293328757248 /home/gloria/Music/news-application-development/news/views.py changed, reloading.
+INFO 2026-01-27 12:44:07,942 autoreload 145467 140013822620160 Watching for file changes with StatReloader
+INFO 2026-01-27 12:46:27,542 basehttp 145467 140013759100608 "GET /dashboard/editor/ HTTP/1.1" 200 7158
+WARNING 2026-01-27 12:46:27,927 basehttp 145467 140013759100608 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 12:46:30,397 basehttp 145467 140013759100608 "GET /articles/ HTTP/1.1" 200 6271
+WARNING 2026-01-27 12:46:30,751 basehttp 145467 140013759100608 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 12:46:39,542 basehttp 145467 140013759100608 "GET /articles/ HTTP/1.1" 200 6271
+WARNING 2026-01-27 12:46:39,957 basehttp 145467 140013759100608 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 12:46:41,975 basehttp 145467 140013759100608 "GET /dashboard/editor/ HTTP/1.1" 200 7158
+WARNING 2026-01-27 12:46:42,312 basehttp 145467 140013759100608 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 12:46:47,620 basehttp 145467 140013759100608 "POST /logout/ HTTP/1.1" 302 0
+INFO 2026-01-27 12:46:47,642 basehttp 145467 140013759100608 "GET /login/ HTTP/1.1" 200 9223
+WARNING 2026-01-27 12:46:48,068 basehttp 145467 140013759100608 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 12:46:53,836 basehttp 145467 140013759100608 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-27 12:46:53,859 basehttp 145467 140013759100608 "GET / HTTP/1.1" 200 7102
+WARNING 2026-01-27 12:46:54,195 basehttp 145467 140013759100608 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 12:46:57,914 basehttp 145467 140013759100608 "GET /articles/ HTTP/1.1" 200 6358
+WARNING 2026-01-27 12:46:58,261 basehttp 145467 140013759100608 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 12:47:01,471 basehttp 145467 140013759100608 "GET /articles/create/ HTTP/1.1" 200 8243
+WARNING 2026-01-27 12:47:01,806 basehttp 145467 140013759100608 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 12:47:02,677 basehttp 145467 140013759100608 "GET /dashboard/journalist/ HTTP/1.1" 200 9994
+WARNING 2026-01-27 12:47:03,001 basehttp 145467 140013759100608 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 12:47:07,116 basehttp 145467 140013748610752 "GET /articles/2/ HTTP/1.1" 302 0
+INFO 2026-01-27 12:47:07,133 basehttp 145467 140013748610752 "GET /articles/ HTTP/1.1" 200 6617
+WARNING 2026-01-27 12:47:07,484 basehttp 145467 140013748610752 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 12:49:13,696 autoreload 145467 140013822620160 /home/gloria/Music/news-application-development/news/views.py changed, reloading.
+INFO 2026-01-27 12:49:17,289 autoreload 147925 140160288883200 Watching for file changes with StatReloader
+INFO 2026-01-27 12:59:01,892 basehttp 147925 140160150795968 "GET /articles/ HTTP/1.1" 200 6358
+WARNING 2026-01-27 12:59:03,159 basehttp 147925 140160150795968 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 12:59:05,443 basehttp 147925 140160150795968 "GET /articles/ HTTP/1.1" 200 6358
+WARNING 2026-01-27 12:59:05,936 basehttp 147925 140160150795968 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 12:59:07,763 basehttp 147925 140160150795968 "GET /publishers/ HTTP/1.1" 200 7879
+WARNING 2026-01-27 12:59:08,469 basehttp 147925 140160150795968 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 12:59:09,143 basehttp 147925 140160150795968 "GET /dashboard/journalist/ HTTP/1.1" 200 9994
+WARNING 2026-01-27 12:59:09,447 basehttp 147925 140160150795968 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 12:59:12,216 basehttp 147925 140160150795968 "GET /articles/2/edit/ HTTP/1.1" 200 8330
+WARNING 2026-01-27 12:59:12,566 basehttp 147925 140160150795968 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 12:59:15,902 basehttp 147925 140160150795968 "POST /articles/2/edit/ HTTP/1.1" 302 0
+INFO 2026-01-27 12:59:15,931 basehttp 147925 140160150795968 "GET /articles/2/ HTTP/1.1" 200 8229
+WARNING 2026-01-27 12:59:16,284 basehttp 147925 140160150795968 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 12:59:19,913 basehttp 147925 140160150795968 "GET /articles/ HTTP/1.1" 200 6358
+WARNING 2026-01-27 12:59:20,267 basehttp 147925 140160150795968 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 12:59:28,435 basehttp 147925 140160150795968 "GET /articles/create/ HTTP/1.1" 200 8243
+WARNING 2026-01-27 12:59:28,830 basehttp 147925 140160142403264 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 12:59:57,144 basehttp 147925 140160142403264 "POST /articles/create/ HTTP/1.1" 302 0
+INFO 2026-01-27 12:59:57,174 basehttp 147925 140160142403264 "GET /dashboard/journalist/ HTTP/1.1" 200 11947
+WARNING 2026-01-27 12:59:57,609 basehttp 147925 140160142403264 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 13:00:45,579 basehttp 147925 140160142403264 "POST /logout/ HTTP/1.1" 302 0
+INFO 2026-01-27 13:00:45,623 basehttp 147925 140160142403264 "GET /login/ HTTP/1.1" 200 9223
+WARNING 2026-01-27 13:00:46,041 basehttp 147925 140160142403264 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 13:00:50,835 basehttp 147925 140160150795968 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-27 13:00:50,853 basehttp 147925 140160150795968 "GET / HTTP/1.1" 200 7012
+WARNING 2026-01-27 13:00:51,283 basehttp 147925 140160150795968 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 13:00:53,679 basehttp 147925 140160150795968 "GET /articles/ HTTP/1.1" 200 6271
+WARNING 2026-01-27 13:00:54,021 basehttp 147925 140160150795968 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 13:00:55,710 basehttp 147925 140160150795968 "GET /dashboard/editor/ HTTP/1.1" 200 13349
+WARNING 2026-01-27 13:00:56,037 basehttp 147925 140160150795968 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 13:01:01,631 basehttp 147925 140160142403264 "POST /articles/3/moderate/ HTTP/1.1" 302 0
+INFO 2026-01-27 13:01:01,682 basehttp 147925 140160142403264 "GET /dashboard/editor/ HTTP/1.1" 200 13622
+WARNING 2026-01-27 13:01:02,015 basehttp 147925 140160142403264 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 13:02:19,388 autoreload 147925 140160288883200 /home/gloria/Music/news-application-development/news/policies.py changed, reloading.
+INFO 2026-01-27 13:02:21,874 autoreload 151998 140122071831040 Watching for file changes with StatReloader
+INFO 2026-01-27 13:02:56,168 autoreload 151998 140122071831040 /home/gloria/Music/news-application-development/news/views.py changed, reloading.
+INFO 2026-01-27 13:03:00,752 autoreload 152379 139686595273216 Watching for file changes with StatReloader
+INFO 2026-01-27 13:05:05,140 basehttp 152379 139686532085440 "GET /dashboard/editor/ HTTP/1.1" 200 12632
+WARNING 2026-01-27 13:05:05,723 basehttp 152379 139686532085440 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 13:05:11,234 basehttp 152379 139686522644160 "GET /dashboard/editor/ HTTP/1.1" 200 12632
+WARNING 2026-01-27 13:05:11,577 basehttp 152379 139686522644160 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 13:05:14,206 basehttp 152379 139686522644160 "GET /articles/2/ HTTP/1.1" 200 7581
+WARNING 2026-01-27 13:05:14,581 basehttp 152379 139686522644160 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 13:05:22,088 basehttp 152379 139686522644160 "GET /publishers/ HTTP/1.1" 200 7880
+WARNING 2026-01-27 13:05:22,439 basehttp 152379 139686522644160 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 13:05:24,015 basehttp 152379 139686522644160 "GET /dashboard/editor/ HTTP/1.1" 200 12632
+WARNING 2026-01-27 13:05:24,333 basehttp 152379 139686522644160 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 13:05:34,351 basehttp 152379 139686522644160 "POST /logout/ HTTP/1.1" 302 0
+INFO 2026-01-27 13:05:34,389 basehttp 152379 139686522644160 "GET /login/ HTTP/1.1" 200 9223
+WARNING 2026-01-27 13:05:34,795 basehttp 152379 139686522644160 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 13:05:39,714 basehttp 152379 139686522644160 "POST /login/ HTTP/1.1" 200 9227
+WARNING 2026-01-27 13:05:40,057 basehttp 152379 139686522644160 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 13:05:46,137 basehttp 152379 139686522644160 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-27 13:05:46,156 basehttp 152379 139686522644160 "GET / HTTP/1.1" 200 7012
+WARNING 2026-01-27 13:05:46,473 basehttp 152379 139686522644160 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 13:05:48,474 basehttp 152379 139686522644160 "GET /articles/ HTTP/1.1" 200 6271
+WARNING 2026-01-27 13:05:48,807 basehttp 152379 139686522644160 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 13:05:49,798 basehttp 152379 139686522644160 "GET /publishers/ HTTP/1.1" 200 7880
+WARNING 2026-01-27 13:05:50,150 basehttp 152379 139686522644160 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 13:05:52,149 basehttp 152379 139686532085440 "GET /dashboard/editor/ HTTP/1.1" 200 13266
+WARNING 2026-01-27 13:05:52,475 basehttp 152379 139686532085440 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 13:05:58,495 basehttp 152379 139686532085440 "POST /articles/3/moderate/ HTTP/1.1" 302 0
+INFO 2026-01-27 13:05:58,522 basehttp 152379 139686532085440 "GET /dashboard/editor/ HTTP/1.1" 200 11955
+WARNING 2026-01-27 13:05:58,819 basehttp 152379 139686532085440 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 13:06:10,101 basehttp 152379 139686532085440 "POST /articles/2/moderate/ HTTP/1.1" 302 0
+INFO 2026-01-27 13:06:10,144 basehttp 152379 139686532085440 "GET /dashboard/editor/ HTTP/1.1" 200 10284
+WARNING 2026-01-27 13:06:10,478 basehttp 152379 139686532085440 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 13:06:15,951 basehttp 152379 139686532085440 "GET /articles/ HTTP/1.1" 200 9308
+INFO 2026-01-27 13:06:16,228 basehttp 152379 139686532085440 "GET /media/articles/WhatsApp_Image_2025-12-08_at_5.32.34_PM_cvb8mOy.jpeg HTTP/1.1" 200 240846
+WARNING 2026-01-27 13:06:16,346 basehttp 152379 139686532085440 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 13:06:19,875 basehttp 152379 139686532085440 "POST /logout/ HTTP/1.1" 302 0
+INFO 2026-01-27 13:06:19,890 basehttp 152379 139686532085440 "GET /login/ HTTP/1.1" 200 9223
+WARNING 2026-01-27 13:06:20,315 basehttp 152379 139686532085440 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 13:06:29,131 basehttp 152379 139686532085440 "GET /register/ HTTP/1.1" 200 14082
+WARNING 2026-01-27 13:06:29,547 basehttp 152379 139686532085440 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 13:06:53,830 basehttp 152379 139686522644160 "POST /register/ HTTP/1.1" 302 0
+INFO 2026-01-27 13:06:53,846 basehttp 152379 139686522644160 "GET / HTTP/1.1" 200 9117
+INFO 2026-01-27 13:06:54,160 basehttp 152379 139686522644160 "GET /media/articles/WhatsApp_Image_2025-12-08_at_5.32.34_PM_cvb8mOy.jpeg HTTP/1.1" 304 0
+WARNING 2026-01-27 13:06:54,225 basehttp 152379 139686522644160 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 13:08:22,530 autoreload 152379 139686595273216 /home/gloria/Music/news-application-development/news/forms.py changed, reloading.
+INFO 2026-01-27 13:08:26,967 autoreload 155319 140697813434880 Watching for file changes with StatReloader
+INFO 2026-01-27 13:08:46,135 autoreload 155319 140697813434880 /home/gloria/Music/news-application-development/news/views.py changed, reloading.
+INFO 2026-01-27 13:08:49,440 autoreload 155519 140347951772160 Watching for file changes with StatReloader
+INFO 2026-01-27 13:09:09,540 autoreload 155519 140347951772160 /home/gloria/Music/news-application-development/news/urls.py changed, reloading.
+INFO 2026-01-27 13:09:11,884 autoreload 155730 139678215684608 Watching for file changes with StatReloader
+INFO 2026-01-27 13:10:14,680 basehttp 155730 139678151866048 "GET /dashboard/editor/ HTTP/1.1" 302 0
+INFO 2026-01-27 13:10:14,779 basehttp 155730 139678151866048 "GET / HTTP/1.1" 200 9089
+INFO 2026-01-27 13:10:14,901 basehttp 155730 139678151866048 "GET /media/articles/WhatsApp_Image_2025-12-08_at_5.32.34_PM_cvb8mOy.jpeg HTTP/1.1" 304 0
+WARNING 2026-01-27 13:10:15,131 basehttp 155730 139678151866048 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 13:10:17,528 basehttp 155730 139678151866048 "POST /logout/ HTTP/1.1" 302 0
+INFO 2026-01-27 13:10:17,548 basehttp 155730 139678151866048 "GET /login/ HTTP/1.1" 200 9223
+WARNING 2026-01-27 13:10:17,958 basehttp 155730 139678151866048 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 13:10:22,314 basehttp 155730 139678151866048 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-27 13:10:22,335 basehttp 155730 139678151866048 "GET / HTTP/1.1" 200 9197
+WARNING 2026-01-27 13:10:22,658 basehttp 155730 139678151866048 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 13:10:27,032 basehttp 155730 139678151866048 "GET /articles/create/ HTTP/1.1" 200 8254
+WARNING 2026-01-27 13:10:27,394 basehttp 155730 139678151866048 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 13:10:38,289 basehttp 155730 139678151866048 "POST /articles/create/ HTTP/1.1" 302 0
+INFO 2026-01-27 13:10:38,379 basehttp 155730 139678151866048 "GET /dashboard/journalist/ HTTP/1.1" 200 14807
+WARNING 2026-01-27 13:10:38,710 basehttp 155730 139678151866048 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 13:10:43,325 basehttp 155730 139678151866048 "POST /logout/ HTTP/1.1" 302 0
+INFO 2026-01-27 13:10:43,353 basehttp 155730 139678151866048 "GET /login/ HTTP/1.1" 200 9223
+WARNING 2026-01-27 13:10:43,755 basehttp 155730 139678151866048 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 13:10:49,079 basehttp 155730 139678151866048 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-27 13:10:49,095 basehttp 155730 139678151866048 "GET / HTTP/1.1" 200 9107
+WARNING 2026-01-27 13:10:49,546 basehttp 155730 139678151866048 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 13:10:53,168 basehttp 155730 139678151866048 "GET /dashboard/editor/ HTTP/1.1" 200 11899
+WARNING 2026-01-27 13:10:53,603 basehttp 155730 139678151866048 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 13:11:03,062 basehttp 155730 139678151866048 "POST /logout/ HTTP/1.1" 302 0
+INFO 2026-01-27 13:11:03,081 basehttp 155730 139678151866048 "GET /login/ HTTP/1.1" 200 9223
+WARNING 2026-01-27 13:11:03,459 basehttp 155730 139678151866048 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 13:11:08,236 basehttp 155730 139678151866048 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-27 13:11:08,257 basehttp 155730 139678151866048 "GET / HTTP/1.1" 200 9107
+WARNING 2026-01-27 13:11:08,594 basehttp 155730 139678151866048 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-27 13:11:11,372 basehttp 155730 139678151866048 "GET /dashboard/editor/ HTTP/1.1" 200 11899
+WARNING 2026-01-27 13:11:11,740 basehttp 155730 139678151866048 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-28 15:22:03,789 autoreload 171900 140102245040640 Watching for file changes with StatReloader
+INFO 2026-01-28 15:22:06,775 basehttp 171900 140102181320384 "GET / HTTP/1.1" 200 8855
+INFO 2026-01-28 15:22:07,331 basehttp 171900 140102181320384 "GET /media/articles/WhatsApp_Image_2025-12-08_at_5.32.34_PM_cvb8mOy.jpeg HTTP/1.1" 304 0
+WARNING 2026-01-28 15:22:08,009 basehttp 171900 140102181320384 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-28 15:22:12,113 basehttp 171900 140102181320384 "POST /logout/ HTTP/1.1" 302 0
+INFO 2026-01-28 15:22:12,173 basehttp 171900 140102181320384 "GET /login/ HTTP/1.1" 200 9223
+WARNING 2026-01-28 15:22:12,694 basehttp 171900 140102181320384 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-28 15:22:13,958 basehttp 171900 140102181320384 "GET /register/ HTTP/1.1" 200 14082
+WARNING 2026-01-28 15:22:14,532 basehttp 171900 140102181320384 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-28 15:26:56,665 autoreload 171900 140102245040640 /home/gloria/Music/news-application-development/news/forms.py changed, reloading.
+INFO 2026-01-28 15:27:02,716 autoreload 175288 140188299756032 Watching for file changes with StatReloader
+INFO 2026-01-28 15:27:42,554 basehttp 175288 140188235855552 "GET /register/ HTTP/1.1" 200 14508
+WARNING 2026-01-28 15:27:43,549 basehttp 175288 140188235855552 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-28 15:28:47,205 basehttp 175288 140188235855552 "POST /register/ HTTP/1.1" 302 0
+INFO 2026-01-28 15:28:47,252 basehttp 175288 140188235855552 "GET / HTTP/1.1" 200 9115
+WARNING 2026-01-28 15:28:47,921 basehttp 175288 140188235855552 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-28 15:28:53,998 basehttp 175288 140188235855552 "POST /logout/ HTTP/1.1" 302 0
+INFO 2026-01-28 15:28:54,069 basehttp 175288 140188235855552 "GET /login/ HTTP/1.1" 200 9223
+WARNING 2026-01-28 15:28:54,583 basehttp 175288 140188235855552 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-28 15:28:58,727 basehttp 175288 140188235855552 "GET /register/ HTTP/1.1" 200 14508
+WARNING 2026-01-28 15:28:59,271 basehttp 175288 140188235855552 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-28 15:29:58,406 basehttp 175288 140188235855552 "POST /register/ HTTP/1.1" 302 0
+INFO 2026-01-28 15:29:58,426 basehttp 175288 140188235855552 "GET / HTTP/1.1" 200 9208
+WARNING 2026-01-28 15:29:58,921 basehttp 175288 140188235855552 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-28 15:30:08,228 basehttp 175288 140188235855552 "GET /articles/create/ HTTP/1.1" 200 8544
+WARNING 2026-01-28 15:30:08,586 basehttp 175288 140188235855552 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-28 15:30:10,077 basehttp 175288 140188222215872 "GET /dashboard/journalist/ HTTP/1.1" 200 6593
+WARNING 2026-01-28 15:30:10,454 basehttp 175288 140188222215872 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-28 15:30:13,374 basehttp 175288 140188222215872 "GET /articles/create/ HTTP/1.1" 200 8544
+WARNING 2026-01-28 15:30:13,991 basehttp 175288 140188222215872 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-28 15:30:43,109 basehttp 175288 140188222215872 "POST /articles/create/ HTTP/1.1" 302 0
+INFO 2026-01-28 15:30:43,230 basehttp 175288 140188222215872 "GET /dashboard/journalist/ HTTP/1.1" 200 8525
+WARNING 2026-01-28 15:30:43,792 basehttp 175288 140188222215872 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-28 15:30:48,678 basehttp 175288 140188222215872 "POST /logout/ HTTP/1.1" 302 0
+INFO 2026-01-28 15:30:48,750 basehttp 175288 140188222215872 "GET /login/ HTTP/1.1" 200 9223
+WARNING 2026-01-28 15:30:49,629 basehttp 175288 140188222215872 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-28 15:30:52,882 basehttp 175288 140188222215872 "GET /register/ HTTP/1.1" 200 14508
+WARNING 2026-01-28 15:30:53,441 basehttp 175288 140188222215872 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-28 15:31:36,534 basehttp 175288 140188222215872 "POST /register/ HTTP/1.1" 302 0
+INFO 2026-01-28 15:31:36,628 basehttp 175288 140188222215872 "GET / HTTP/1.1" 200 9124
+WARNING 2026-01-28 15:31:37,345 basehttp 175288 140188235855552 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-28 15:31:41,523 basehttp 175288 140188235855552 "GET /articles/ HTTP/1.1" 200 9307
+WARNING 2026-01-28 15:31:42,082 basehttp 175288 140188235855552 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-28 15:31:43,420 basehttp 175288 140188235855552 "GET /dashboard/editor/ HTTP/1.1" 200 13786
+WARNING 2026-01-28 15:31:43,836 basehttp 175288 140188235855552 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-28 15:36:34,791 autoreload 175288 140188299756032 /home/gloria/Music/news-application-development/news/forms.py changed, reloading.
+INFO 2026-01-28 15:36:38,016 autoreload 179768 139957493387776 Watching for file changes with StatReloader
+INFO 2026-01-28 15:38:08,581 autoreload 179768 139957493387776 /home/gloria/Music/news-application-development/news/views.py changed, reloading.
+INFO 2026-01-28 15:38:13,795 autoreload 180423 139816188543488 Watching for file changes with StatReloader
+INFO 2026-01-28 15:38:38,443 autoreload 180423 139816188543488 /home/gloria/Music/news-application-development/news/urls.py changed, reloading.
+INFO 2026-01-28 15:38:40,545 autoreload 180656 140214154998272 Watching for file changes with StatReloader
+INFO 2026-01-28 15:40:23,763 autoreload 180656 140214154998272 /home/gloria/Music/news-application-development/news/forms.py changed, reloading.
+INFO 2026-01-28 15:40:27,512 autoreload 181495 140499013263872 Watching for file changes with StatReloader
+INFO 2026-01-28 15:55:26,737 autoreload 181495 140499013263872 /home/gloria/Music/news-application-development/news/forms.py changed, reloading.
+INFO 2026-01-28 15:55:30,912 autoreload 189000 140704296432128 Watching for file changes with StatReloader
+INFO 2026-01-28 15:56:39,782 autoreload 189000 140704296432128 /home/gloria/Music/news-application-development/news/forms.py changed, reloading.
+INFO 2026-01-28 15:56:40,929 autoreload 189528 139753657102848 Watching for file changes with StatReloader
+INFO 2026-01-28 15:57:29,860 autoreload 189528 139753657102848 /home/gloria/Music/news-application-development/news/views.py changed, reloading.
+INFO 2026-01-28 15:57:32,777 autoreload 189905 140655462154752 Watching for file changes with StatReloader
+INFO 2026-01-28 15:58:06,492 autoreload 189905 140655462154752 /home/gloria/Music/news-application-development/news/views.py changed, reloading.
+INFO 2026-01-28 15:58:08,813 autoreload 190208 140261857145344 Watching for file changes with StatReloader
+INFO 2026-01-28 15:58:26,353 autoreload 190208 140261857145344 /home/gloria/Music/news-application-development/news/urls.py changed, reloading.
+INFO 2026-01-28 15:58:27,629 autoreload 190358 140041508123136 Watching for file changes with StatReloader
+INFO 2026-01-28 15:59:00,411 autoreload 190358 140041508123136 /home/gloria/Music/news-application-development/news/signals.py changed, reloading.
+INFO 2026-01-28 15:59:01,663 autoreload 190627 139901146173952 Watching for file changes with StatReloader
+INFO 2026-01-28 16:01:05,765 basehttp 190627 139901083317952 "GET /publishers/create/ HTTP/1.1" 200 7635
+WARNING 2026-01-28 16:01:06,436 basehttp 190627 139901083317952 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-28 16:01:10,145 basehttp 190627 139901083317952 "GET /articles/ HTTP/1.1" 200 9307
+WARNING 2026-01-28 16:01:10,584 basehttp 190627 139901083317952 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-28 16:01:14,251 basehttp 190627 139901083317952 "GET /publishers/ HTTP/1.1" 200 7879
+WARNING 2026-01-28 16:01:14,615 basehttp 190627 139901083317952 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-28 16:01:17,364 basehttp 190627 139901072828096 "GET /publishers/2/ HTTP/1.1" 200 6983
+WARNING 2026-01-28 16:01:17,815 basehttp 190627 139901072828096 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-28 16:02:26,300 autoreload 190627 139901146173952 /home/gloria/Music/news-application-development/news/policies.py changed, reloading.
+INFO 2026-01-28 16:02:31,626 autoreload 192217 140234713117184 Watching for file changes with StatReloader
+INFO 2026-01-28 16:02:38,895 basehttp 192217 140234574526144 "POST /logout/ HTTP/1.1" 302 0
+INFO 2026-01-28 16:02:39,153 basehttp 192217 140234574526144 "GET /login/ HTTP/1.1" 200 9223
+WARNING 2026-01-28 16:02:40,289 basehttp 192217 140234574526144 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-28 16:02:48,770 autoreload 192217 140234713117184 /home/gloria/Music/news-application-development/news/views.py changed, reloading.
+INFO 2026-01-28 16:02:50,191 autoreload 192387 140306684781056 Watching for file changes with StatReloader
+INFO 2026-01-28 16:02:55,424 basehttp 192387 140306620085952 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-28 16:02:55,460 basehttp 192387 140306620085952 "GET / HTTP/1.1" 200 9189
+WARNING 2026-01-28 16:02:56,084 basehttp 192387 140306620085952 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-28 16:02:59,346 basehttp 192387 140306620085952 "GET /articles/create/ HTTP/1.1" 200 8250
+WARNING 2026-01-28 16:02:59,813 basehttp 192387 140306620085952 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-28 16:03:09,167 basehttp 192387 140306610644672 "GET /dashboard/journalist/ HTTP/1.1" 200 8246
+WARNING 2026-01-28 16:03:09,932 basehttp 192387 140306610644672 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-28 16:03:13,216 basehttp 192387 140306610644672 "GET /articles/create/ HTTP/1.1" 200 8250
+WARNING 2026-01-28 16:03:13,755 basehttp 192387 140306610644672 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-28 16:03:16,397 basehttp 192387 140306610644672 "GET /articles/ HTTP/1.1" 200 9391
+WARNING 2026-01-28 16:03:16,774 basehttp 192387 140306610644672 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-28 16:05:35,980 basehttp 192387 140306610644672 "GET /articles/create/ HTTP/1.1" 200 8250
+WARNING 2026-01-28 16:05:36,571 basehttp 192387 140306610644672 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-28 16:05:37,806 basehttp 192387 140306610644672 "POST /logout/ HTTP/1.1" 302 0
+INFO 2026-01-28 16:05:37,845 basehttp 192387 140306610644672 "GET /login/ HTTP/1.1" 200 9223
+WARNING 2026-01-28 16:05:38,466 basehttp 192387 140306610644672 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-28 16:05:45,418 basehttp 192387 140306610644672 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-28 16:05:45,439 basehttp 192387 140306610644672 "GET / HTTP/1.1" 200 9105
+WARNING 2026-01-28 16:05:45,875 basehttp 192387 140306610644672 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-28 16:05:50,681 basehttp 192387 140306610644672 "GET /dashboard/editor/ HTTP/1.1" 200 14737
+WARNING 2026-01-28 16:05:51,292 basehttp 192387 140306610644672 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-28 16:05:58,731 basehttp 192387 140306610644672 "POST /articles/4/moderate/ HTTP/1.1" 302 0
+INFO 2026-01-28 16:05:58,772 basehttp 192387 140306610644672 "GET /dashboard/editor/ HTTP/1.1" 200 13344
+WARNING 2026-01-28 16:05:59,126 basehttp 192387 140306610644672 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-28 16:06:14,266 basehttp 192387 140306610644672 "POST /articles/5/moderate/ HTTP/1.1" 302 0
+INFO 2026-01-28 16:06:14,322 basehttp 192387 140306610644672 "GET /dashboard/editor/ HTTP/1.1" 200 11681
+WARNING 2026-01-28 16:06:14,717 basehttp 192387 140306610644672 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-28 16:06:19,964 basehttp 192387 140306610644672 "POST /logout/ HTTP/1.1" 302 0
+INFO 2026-01-28 16:06:20,041 basehttp 192387 140306610644672 "GET /login/ HTTP/1.1" 200 9223
+WARNING 2026-01-28 16:06:20,709 basehttp 192387 140306610644672 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-28 16:06:26,714 basehttp 192387 140306610644672 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-28 16:06:26,731 basehttp 192387 140306610644672 "GET / HTTP/1.1" 200 11022
+WARNING 2026-01-28 16:06:27,199 basehttp 192387 140306610644672 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-28 16:06:30,814 basehttp 192387 140306610644672 "GET /dashboard/editor/ HTTP/1.1" 200 11420
+WARNING 2026-01-28 16:06:31,230 basehttp 192387 140306610644672 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-28 16:06:34,190 autoreload 192387 140306684781056 /home/gloria/Music/news-application-development/news/models.py changed, reloading.
+INFO 2026-01-28 16:06:36,028 autoreload 194197 140263873008128 Watching for file changes with StatReloader
+INFO 2026-01-28 16:08:02,654 basehttp 194197 140263809873600 "POST /articles/1/moderate/ HTTP/1.1" 302 0
+INFO 2026-01-28 16:08:02,831 basehttp 194197 140263809873600 "GET /dashboard/editor/ HTTP/1.1" 200 10110
+WARNING 2026-01-28 16:08:03,385 basehttp 194197 140263809873600 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-28 16:08:07,556 basehttp 194197 140263809873600 "POST /logout/ HTTP/1.1" 302 0
+INFO 2026-01-28 16:08:07,602 basehttp 194197 140263809873600 "GET /login/ HTTP/1.1" 200 9223
+WARNING 2026-01-28 16:08:08,679 basehttp 194197 140263809873600 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-28 16:09:08,229 basehttp 194197 140263809873600 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-28 16:09:08,245 basehttp 194197 140263809873600 "GET / HTTP/1.1" 200 11975
+WARNING 2026-01-28 16:09:08,547 basehttp 194197 140263809873600 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-28 16:09:11,575 basehttp 194197 140263809873600 "GET /articles/5/ HTTP/1.1" 200 8620
+WARNING 2026-01-28 16:09:11,881 basehttp 194197 140263809873600 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-28 16:10:15,082 autoreload 194197 140263873008128 /home/gloria/Music/news-application-development/news/views.py changed, reloading.
+INFO 2026-01-28 16:10:16,697 autoreload 195883 139949267419648 Watching for file changes with StatReloader
+INFO 2026-01-28 16:13:56,197 basehttp 195883 139949204567744 "GET /articles/5/ HTTP/1.1" 200 8620
+WARNING 2026-01-28 16:13:56,836 basehttp 195883 139949204567744 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-28 16:13:58,290 basehttp 195883 139949204567744 "POST /logout/ HTTP/1.1" 302 0
+INFO 2026-01-28 16:13:58,336 basehttp 195883 139949204567744 "GET /login/ HTTP/1.1" 200 9223
+WARNING 2026-01-28 16:13:59,081 basehttp 195883 139949204567744 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-28 16:14:04,563 basehttp 195883 139949204567744 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-28 16:14:04,585 basehttp 195883 139949204567744 "GET / HTTP/1.1" 200 12074
+WARNING 2026-01-28 16:14:05,002 basehttp 195883 139949204567744 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-28 16:14:12,638 basehttp 195883 139949204567744 "GET /dashboard/journalist/ HTTP/1.1" 200 13510
+WARNING 2026-01-28 16:14:12,938 basehttp 195883 139949204567744 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-28 16:14:17,113 basehttp 195883 139949204567744 "GET /articles/create/ HTTP/1.1" 200 8254
+WARNING 2026-01-28 16:14:17,388 basehttp 195883 139949204567744 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-28 16:14:21,056 basehttp 195883 139949204567744 "GET /articles/create/ HTTP/1.1" 200 8254
+WARNING 2026-01-28 16:14:21,343 basehttp 195883 139949204567744 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-28 16:14:23,865 basehttp 195883 139949204567744 "GET /dashboard/journalist/ HTTP/1.1" 200 13510
+WARNING 2026-01-28 16:14:24,158 basehttp 195883 139949204567744 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-28 16:16:35,487 autoreload 195883 139949267419648 /home/gloria/Music/news-application-development/news/models.py changed, reloading.
+INFO 2026-01-28 16:16:38,278 autoreload 198733 140014268551680 Watching for file changes with StatReloader
+INFO 2026-01-28 16:18:47,286 autoreload 199712 139763427717632 Watching for file changes with StatReloader
+INFO 2026-01-28 16:18:53,647 basehttp 199712 139763363346112 "GET /dashboard/journalist/ HTTP/1.1" 200 13759
+WARNING 2026-01-28 16:18:54,004 basehttp 199712 139763363346112 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-28 16:18:59,714 basehttp 199712 139763363346112 "GET /newsletters/ HTTP/1.1" 200 6533
+WARNING 2026-01-28 16:19:00,060 basehttp 199712 139763363346112 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-28 16:19:01,969 basehttp 199712 139763363346112 "GET /newsletters/create/ HTTP/1.1" 200 7517
+WARNING 2026-01-28 16:19:02,250 basehttp 199712 139763363346112 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-28 16:19:14,035 basehttp 199712 139763363346112 "POST /newsletters/create/ HTTP/1.1" 302 0
+INFO 2026-01-28 16:19:14,059 basehttp 199712 139763363346112 "GET /newsletters/1/ HTTP/1.1" 200 7599
+WARNING 2026-01-28 16:19:14,394 basehttp 199712 139763363346112 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-28 16:19:17,484 basehttp 199712 139763363346112 "POST /newsletters/1/send/ HTTP/1.1" 302 0
+INFO 2026-01-28 16:19:17,501 basehttp 199712 139763363346112 "GET /newsletters/1/ HTTP/1.1" 200 7295
+WARNING 2026-01-28 16:19:17,843 basehttp 199712 139763363346112 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-28 16:19:20,280 basehttp 199712 139763363346112 "GET /dashboard/journalist/ HTTP/1.1" 200 13759
+WARNING 2026-01-28 16:19:20,564 basehttp 199712 139763363346112 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-28 16:19:24,712 basehttp 199712 139763363346112 "GET /articles/ HTTP/1.1" 200 13213
+WARNING 2026-01-28 16:19:24,999 basehttp 199712 139763363346112 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-28 16:19:29,716 basehttp 199712 139763363346112 "GET /articles/ HTTP/1.1" 200 13213
+WARNING 2026-01-28 16:19:29,999 basehttp 199712 139763363346112 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-28 16:19:31,985 basehttp 199712 139763363346112 "GET /articles/ HTTP/1.1" 200 13213
+WARNING 2026-01-28 16:19:32,293 basehttp 199712 139763363346112 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-28 16:19:34,655 basehttp 199712 139763363346112 "GET /publishers/ HTTP/1.1" 200 7879
+WARNING 2026-01-28 16:19:34,894 basehttp 199712 139763363346112 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-28 16:19:36,129 basehttp 199712 139763363346112 "GET /dashboard/journalist/ HTTP/1.1" 200 13759
+WARNING 2026-01-28 16:19:36,388 basehttp 199712 139763363346112 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-28 16:19:47,279 basehttp 199712 139763363346112 "GET /newsletters/create/ HTTP/1.1" 200 7517
+WARNING 2026-01-28 16:19:47,573 basehttp 199712 139763363346112 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-28 16:19:51,415 basehttp 199712 139763363346112 "GET /newsletters/ HTTP/1.1" 200 7108
+WARNING 2026-01-28 16:19:51,689 basehttp 199712 139763363346112 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-28 16:19:55,729 basehttp 199712 139763363346112 "GET /dashboard/journalist/ HTTP/1.1" 200 13759
+WARNING 2026-01-28 16:19:55,991 basehttp 199712 139763363346112 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-28 16:19:57,779 basehttp 199712 139763363346112 "GET /articles/create/ HTTP/1.1" 200 8254
+WARNING 2026-01-28 16:19:58,089 basehttp 199712 139763363346112 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-28 16:20:04,153 basehttp 199712 139763363346112 "POST /logout/ HTTP/1.1" 302 0
+INFO 2026-01-28 16:20:04,193 basehttp 199712 139763363346112 "GET /login/ HTTP/1.1" 200 9223
+WARNING 2026-01-28 16:20:04,654 basehttp 199712 139763363346112 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-28 16:20:16,956 basehttp 199712 139763363346112 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-28 16:20:16,974 basehttp 199712 139763363346112 "GET / HTTP/1.1" 200 11973
+WARNING 2026-01-28 16:20:17,306 basehttp 199712 139763363346112 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-28 16:20:25,630 basehttp 199712 139763363346112 "GET /publishers/ HTTP/1.1" 200 7782
+WARNING 2026-01-28 16:20:25,896 basehttp 199712 139763363346112 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-28 16:20:29,213 basehttp 199712 139763363346112 "GET /articles/ HTTP/1.1" 200 13116
+WARNING 2026-01-28 16:20:29,508 basehttp 199712 139763363346112 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-28 16:20:35,300 basehttp 199712 139763363346112 "GET /dashboard/reader/ HTTP/1.1" 200 7256
+WARNING 2026-01-28 16:20:35,607 basehttp 199712 139763363346112 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-28 16:20:43,161 basehttp 199712 139763363346112 "GET /publishers/ HTTP/1.1" 200 7782
+WARNING 2026-01-28 16:20:43,462 basehttp 199712 139763363346112 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-28 16:20:45,085 basehttp 199712 139763363346112 "GET /publishers/2/ HTTP/1.1" 200 8350
+WARNING 2026-01-28 16:20:45,375 basehttp 199712 139763363346112 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-28 16:20:48,180 basehttp 199712 139763363346112 "POST /publishers/2/subscribe/ HTTP/1.1" 302 0
+INFO 2026-01-28 16:20:48,212 basehttp 199712 139763363346112 "GET /publishers/2/ HTTP/1.1" 200 8605
+WARNING 2026-01-28 16:20:48,628 basehttp 199712 139763363346112 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-28 16:29:26,600 autoreload 199712 139763427717632 /home/gloria/Music/news-application-development/news/models.py changed, reloading.
+INFO 2026-01-28 16:29:32,357 autoreload 205578 139801199374848 Watching for file changes with StatReloader
+INFO 2026-01-28 16:31:35,517 basehttp 205578 139801136199360 "GET /publishers/2/ HTTP/1.1" 200 8355
+WARNING 2026-01-28 16:31:36,090 basehttp 205578 139801136199360 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-28 16:31:39,926 basehttp 205578 139801136199360 "GET /articles/5/ HTTP/1.1" 200 8619
+WARNING 2026-01-28 16:31:40,392 basehttp 205578 139801136199360 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-28 16:31:43,852 basehttp 205578 139801136199360 "POST /logout/ HTTP/1.1" 302 0
+INFO 2026-01-28 16:31:43,909 basehttp 205578 139801136199360 "GET /login/ HTTP/1.1" 200 9223
+WARNING 2026-01-28 16:31:44,449 basehttp 205578 139801136199360 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-28 16:31:51,069 basehttp 205578 139801136199360 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-28 16:31:51,093 basehttp 205578 139801136199360 "GET / HTTP/1.1" 200 11984
+WARNING 2026-01-28 16:31:51,482 basehttp 205578 139801136199360 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-28 16:31:56,170 basehttp 205578 139801136199360 "GET /dashboard/editor/ HTTP/1.1" 200 9848
+WARNING 2026-01-28 16:31:56,693 basehttp 205578 139801136199360 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-28 16:32:01,140 basehttp 205578 139801136199360 "GET /dashboard/editor/manage-users/ HTTP/1.1" 200 28963
+WARNING 2026-01-28 16:32:01,561 basehttp 205578 139801136199360 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-28 16:32:07,123 basehttp 205578 139801136199360 "GET /dashboard/editor/ HTTP/1.1" 200 9848
+WARNING 2026-01-28 16:32:07,684 basehttp 205578 139801136199360 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-28 16:32:11,004 basehttp 205578 139801136199360 "GET /articles/ HTTP/1.1" 200 13126
+WARNING 2026-01-28 16:32:11,461 basehttp 205578 139801136199360 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-28 16:32:14,340 basehttp 205578 139801136199360 "GET /articles/5/ HTTP/1.1" 200 8629
+WARNING 2026-01-28 16:32:14,758 basehttp 205578 139801136199360 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-28 16:32:18,322 basehttp 205578 139801136199360 "GET /articles/ HTTP/1.1" 200 13126
+WARNING 2026-01-28 16:32:18,943 basehttp 205578 139801136199360 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-28 16:39:02,381 basehttp 205578 139801136199360 "POST /logout/ HTTP/1.1" 302 0
+INFO 2026-01-28 16:39:02,447 basehttp 205578 139801136199360 "GET /login/ HTTP/1.1" 200 9223
+WARNING 2026-01-28 16:39:02,990 basehttp 205578 139801136199360 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-28 16:39:03,814 basehttp 205578 139801136199360 "GET /register/ HTTP/1.1" 200 14508
+WARNING 2026-01-28 16:39:04,267 basehttp 205578 139801051264704 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-29 15:12:09,400 autoreload 116095 140522055918080 Watching for file changes with StatReloader
+INFO 2026-01-29 15:12:12,763 basehttp 116095 140521925244608 "GET / HTTP/1.1" 200 11243
+INFO 2026-01-29 15:12:12,961 basehttp 116095 140521925244608 "GET /media/articles/WhatsApp_Image_2025-12-08_at_5.32.34_PM_cvb8mOy.jpeg HTTP/1.1" 200 240846
+WARNING 2026-01-29 15:12:13,188 basehttp 116095 140521914754752 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-29 15:12:24,388 basehttp 116095 140521914754752 "GET /login/ HTTP/1.1" 200 8954
+WARNING 2026-01-29 15:12:24,737 basehttp 116095 140521914754752 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-29 15:12:29,018 basehttp 116095 140521925244608 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-29 15:12:29,047 basehttp 116095 140521925244608 "GET / HTTP/1.1" 200 11984
+WARNING 2026-01-29 15:12:29,319 basehttp 116095 140521925244608 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-29 15:12:33,226 basehttp 116095 140521925244608 "GET /dashboard/editor/ HTTP/1.1" 200 9848
+WARNING 2026-01-29 15:12:33,495 basehttp 116095 140521925244608 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-29 15:12:42,776 basehttp 116095 140521925244608 "GET /publishers/ HTTP/1.1" 200 7880
+WARNING 2026-01-29 15:12:43,023 basehttp 116095 140521925244608 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-29 15:12:44,567 basehttp 116095 140521925244608 "GET /articles/ HTTP/1.1" 200 13126
+WARNING 2026-01-29 15:12:44,830 basehttp 116095 140521925244608 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-29 15:21:30,682 basehttp 116095 140521925244608 "GET /dashboard/editor/ HTTP/1.1" 200 9848
+WARNING 2026-01-29 15:21:31,025 basehttp 116095 140521925244608 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-29 15:21:32,622 basehttp 116095 140521925244608 "POST /logout/ HTTP/1.1" 302 0
+INFO 2026-01-29 15:21:32,642 basehttp 116095 140521925244608 "GET /login/ HTTP/1.1" 200 9223
+WARNING 2026-01-29 15:21:33,004 basehttp 116095 140521925244608 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-29 15:21:41,135 basehttp 116095 140521925244608 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-29 15:21:41,155 basehttp 116095 140521925244608 "GET / HTTP/1.1" 200 12066
+WARNING 2026-01-29 15:21:41,444 basehttp 116095 140521925244608 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-29 15:21:43,558 basehttp 116095 140521925244608 "GET /articles/create/ HTTP/1.1" 200 8250
+WARNING 2026-01-29 15:21:43,823 basehttp 116095 140521925244608 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-29 15:21:51,987 basehttp 116095 140521914754752 "POST /articles/create/ HTTP/1.1" 302 0
+INFO 2026-01-29 15:21:52,027 basehttp 116095 140521914754752 "GET /dashboard/journalist/ HTTP/1.1" 200 11067
+WARNING 2026-01-29 15:21:52,332 basehttp 116095 140521914754752 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-29 15:21:59,430 basehttp 116095 140521914754752 "POST /logout/ HTTP/1.1" 302 0
+INFO 2026-01-29 15:21:59,445 basehttp 116095 140521914754752 "GET /login/ HTTP/1.1" 200 9223
+WARNING 2026-01-29 15:21:59,824 basehttp 116095 140521914754752 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-29 15:22:03,654 basehttp 116095 140521914754752 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-29 15:22:03,676 basehttp 116095 140521914754752 "GET / HTTP/1.1" 200 11984
+WARNING 2026-01-29 15:22:03,980 basehttp 116095 140521914754752 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-29 15:22:06,580 basehttp 116095 140521914754752 "GET /dashboard/editor/ HTTP/1.1" 200 11956
+WARNING 2026-01-29 15:22:06,839 basehttp 116095 140521914754752 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-29 15:22:11,703 basehttp 116095 140521914754752 "POST /articles/6/moderate/ HTTP/1.1" 302 0
+INFO 2026-01-29 15:22:11,734 basehttp 116095 140521914754752 "GET /dashboard/editor/ HTTP/1.1" 200 10653
+WARNING 2026-01-29 15:22:12,016 basehttp 116095 140521914754752 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-29 15:22:51,133 basehttp 116095 140521914754752 "POST /logout/ HTTP/1.1" 302 0
+INFO 2026-01-29 15:22:51,155 basehttp 116095 140521914754752 "GET /login/ HTTP/1.1" 200 9223
+WARNING 2026-01-29 15:22:51,562 basehttp 116095 140521914754752 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-29 15:22:58,782 basehttp 116095 140521914754752 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-29 15:22:58,802 basehttp 116095 140521914754752 "GET / HTTP/1.1" 200 13020
+WARNING 2026-01-29 15:22:59,066 basehttp 116095 140521914754752 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-29 15:23:00,695 basehttp 116095 140521914754752 "GET /articles/create/ HTTP/1.1" 200 8250
+WARNING 2026-01-29 15:23:00,990 basehttp 116095 140521914754752 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-29 15:23:13,038 basehttp 116095 140521914754752 "POST /articles/create/ HTTP/1.1" 302 0
+INFO 2026-01-29 15:23:13,080 basehttp 116095 140521914754752 "GET /dashboard/journalist/ HTTP/1.1" 200 12853
+WARNING 2026-01-29 15:23:13,554 basehttp 116095 140521914754752 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-29 15:23:29,022 basehttp 116095 140521914754752 "POST /logout/ HTTP/1.1" 302 0
+INFO 2026-01-29 15:23:29,036 basehttp 116095 140521914754752 "GET /login/ HTTP/1.1" 200 9223
+WARNING 2026-01-29 15:23:29,516 basehttp 116095 140521914754752 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-29 15:23:37,476 basehttp 116095 140521914754752 "POST /login/ HTTP/1.1" 302 0
+INFO 2026-01-29 15:23:37,496 basehttp 116095 140521914754752 "GET / HTTP/1.1" 200 12938
+WARNING 2026-01-29 15:23:37,880 basehttp 116095 140521914754752 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-29 15:23:43,902 basehttp 116095 140521914754752 "GET /dashboard/editor/ HTTP/1.1" 200 12502
+WARNING 2026-01-29 15:23:44,293 basehttp 116095 140521914754752 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-29 15:23:48,449 basehttp 116095 140521914754752 "POST /articles/7/moderate/ HTTP/1.1" 302 0
+INFO 2026-01-29 15:23:48,473 basehttp 116095 140521914754752 "GET /dashboard/editor/ HTTP/1.1" 200 11198
+WARNING 2026-01-29 15:23:48,845 basehttp 116095 140521914754752 "GET /static/favicon.svg HTTP/1.1" 404 1893
+INFO 2026-01-29 15:25:26,306 autoreload 116095 140522055918080 /home/gloria/Music/news-application-development/news_project/settings.py changed, reloading.
+INFO 2026-01-29 15:25:28,214 autoreload 122433 139673336988160 Watching for file changes with StatReloader
+INFO 2026-01-29 15:26:15,805 basehttp 122433 139673204684480 "GET /dashboard/editor/ HTTP/1.1" 200 10936
+INFO 2026-01-29 15:26:16,163 basehttp 122433 139673204684480 "GET /static/favicon.svg HTTP/1.1" 200 503
+INFO 2026-01-29 15:26:19,548 basehttp 122433 139673204684480 "GET /publishers/create/ HTTP/1.1" 200 7636
+INFO 2026-01-29 15:26:45,591 basehttp 122433 139673204684480 "POST /publishers/create/ HTTP/1.1" 302 0
+INFO 2026-01-29 15:26:45,644 basehttp 122433 139673204684480 "GET /publishers/3/ HTTP/1.1" 200 7335

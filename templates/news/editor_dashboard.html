@@ -4,6 +4,10 @@
 
 {% block content %}
 <h1 style="font-size: 2.5rem; font-weight: 700; margin-bottom: 2rem;">Editor Dashboard</h1>
+<div style="margin-bottom:1rem;">
+    <a href="{% url 'editor_manage_users' %}" class="btn btn-secondary">Manage Users & Roles</a>
+    <a href="{% url 'publisher_create' %}" class="btn btn-primary">Create Publisher</a>
+  </div>
 
 <div style="display: grid; grid-template-columns: 2fr 1fr; gap: 2rem;">
     <!-- Pending Articles -->
@@ -30,10 +34,21 @@
                             <p style="color: #4b5563; margin-bottom: 1rem;">{{ article.summary|truncatewords:25 }}</p>
                         {% endif %}
                         
-                        <div style="display: flex; gap: 1rem;">
-                            <a href="{% url 'article_approve' article.pk %}" class="btn btn-primary" style="padding: 0.5rem 1rem; font-size: 0.875rem;">
-                                Review & Approve
-                            </a>
+                        <div style="display: flex; gap: 1rem; align-items:center;">
+                            {% if article.id in approvable_ids %}
+                            <form action="{% url 'article_moderate' article.pk %}" method="post" onsubmit="return confirm('Approve this article?');">
+                                {% csrf_token %}
+                                <input type="hidden" name="action" value="approve" />
+                                <button type="submit" class="btn btn-primary" style="padding: 0.5rem 1rem; font-size: 0.875rem;">Approve</button>
+                            </form>
+                            {% else %}
+                            <button type="button" class="btn btn-primary" style="padding: 0.5rem 1rem; font-size: 0.875rem; opacity:0.5; cursor:not-allowed;" title="You are not affiliated with this article's publisher.">Approve</button>
+                            {% endif %}
+                            <form action="{% url 'article_moderate' article.pk %}" method="post" onsubmit="return confirm('Reject and keep as pending?');">
+                                {% csrf_token %}
+                                <input type="hidden" name="action" value="reject" />
+                                <button type="submit" class="btn btn-danger" style="padding: 0.5rem 1rem; font-size: 0.875rem;">Reject</button>
+                            </form>
                             <a href="{% url 'article_detail' article.pk %}" class="btn btn-secondary" style="padding: 0.5rem 1rem; font-size: 0.875rem;">
                                 View Full Article
                             </a>

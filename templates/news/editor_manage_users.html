@@ -1,0 +1,79 @@
+{% extends 'base.html' %}
+
+{% block title %}Manage Users & Roles - News Application{% endblock %}
+
+{% block content %}
+<h1 style="font-size: 2rem; font-weight: 700; margin-bottom: 1rem;">Manage Users & Roles</h1>
+<p style="color:#6b7280; margin-bottom: 1rem;">Assign roles to existing users. Changes take effect immediately.</p>
+
+<div class="card">
+  <table style="width:100%; border-collapse: collapse;">
+    <thead>
+      <tr>
+        <th style="text-align:left; padding: 0.5rem; border-bottom: 1px solid #e5e7eb;">Username</th>
+        <th style="text-align:left; padding: 0.5rem; border-bottom: 1px solid #e5e7eb;">Email</th>
+        <th style="text-align:left; padding: 0.5rem; border-bottom: 1px solid #e5e7eb;">Current Role</th>
+        <th style="text-align:left; padding: 0.5rem; border-bottom: 1px solid #e5e7eb;">Set Role</th>
+        <th style="text-align:left; padding: 0.5rem; border-bottom: 1px solid #e5e7eb;">Affiliations</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for u in users %}
+      <tr>
+        <td style="padding: 0.5rem; border-bottom: 1px solid #f3f4f6;">{{ u.username }}</td>
+        <td style="padding: 0.5rem; border-bottom: 1px solid #f3f4f6;">{{ u.email|default:'-' }}</td>
+        <td style="padding: 0.5rem; border-bottom: 1px solid #f3f4f6;">{{ u.get_role_display }}</td>
+        <td style="padding: 0.5rem; border-bottom: 1px solid #f3f4f6;">
+          <form method="post" style="display:flex; gap:0.5rem; align-items:center;">
+            {% csrf_token %}
+            <input type="hidden" name="user_id" value="{{ u.id }}" />
+            <select name="role" style="padding:0.4rem; border:1px solid #e5e7eb; border-radius:6px;">
+              <option value="reader" {% if u.role == 'reader' %}selected{% endif %}>Reader</option>
+              <option value="journalist" {% if u.role == 'journalist' %}selected{% endif %}>Journalist</option>
+              <option value="editor" {% if u.role == 'editor' %}selected{% endif %}>Editor</option>
+            </select>
+            <button type="submit" class="btn btn-primary" style="padding:0.4rem 0.75rem;">Update</button>
+          </form>
+        </td>
+        <td style="padding: 0.5rem; border-bottom: 1px solid #f3f4f6;">
+          <div style="display:flex; flex-direction:column; gap:0.5rem;">
+            <!-- Current affiliations with remove buttons -->
+            <div>
+              {% if u.affiliated_publishers.all %}
+                {% for p in u.affiliated_publishers.all %}
+                  <form method="post" style="display:inline-block; margin:0 0.25rem 0.25rem 0;">
+                    {% csrf_token %}
+                    <input type="hidden" name="user_id" value="{{ u.id }}" />
+                    <input type="hidden" name="publisher_id" value="{{ p.id }}" />
+                    <input type="hidden" name="action" value="remove_affiliation" />
+                    <span class="btn btn-secondary" style="background:#eef2ff; color:#3730a3; cursor:default;">{{ p.name }}</span>
+                    <button type="submit" class="btn btn-danger" style="padding:0.25rem 0.5rem; margin-left:0.25rem;">Remove</button>
+                  </form>
+                {% empty %}
+                  <span style="color:#6b7280;">No affiliations</span>
+                {% endfor %}
+              {% endif %}
+            </div>
+            <!-- Add new affiliation -->
+            <form method="post" style="display:flex; gap:0.5rem; align-items:center;">
+              {% csrf_token %}
+              <input type="hidden" name="user_id" value="{{ u.id }}" />
+              <input type="hidden" name="action" value="add_affiliation" />
+              <select name="publisher_id" style="padding:0.4rem; border:1px solid #e5e7eb; border-radius:6px;">
+                <option value="">Select publisher</option>
+                {% for p in publishers %}
+                  <option value="{{ p.id }}" {% if p in u.affiliated_publishers.all %}disabled{% endif %}>{{ p.name }}</option>
+                {% endfor %}
+              </select>
+              <button type="submit" class="btn btn-primary" style="padding:0.4rem 0.75rem;">Add</button>
+            </form>
+          </div>
+        </td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+
+<p style="margin-top:1rem; color:#6b7280;">Tip: Use the Admin to manage affiliated publishers for editors and journalists.</p>
+{% endblock %}

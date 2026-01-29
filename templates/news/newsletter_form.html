@@ -1,0 +1,44 @@
+{% extends 'base.html' %}
+
+{% block title %}{{ action }} Newsletter{% endblock %}
+
+{% block content %}
+<h1 style="font-size: 2rem; font-weight:700; margin-bottom: 1rem;">{{ action }} Newsletter</h1>
+
+<form method="post" enctype="multipart/form-data" class="card" style="padding: 1rem; max-width: 800px;">
+  {% csrf_token %}
+  {% if form.non_field_errors %}
+    <div class="alert alert-danger">{{ form.non_field_errors }}</div>
+  {% endif %}
+
+  <div style="display:grid; gap: 1rem;">
+    <div>
+      <label for="id_title" style="display:block; font-weight:600;">Title</label>
+      {{ form.title }}
+      {{ form.title.errors }}
+    </div>
+
+    <div>
+      <label for="id_publisher" style="display:block; font-weight:600;">Publisher (optional)</label>
+      {{ form.publisher }}
+      {% if form.publisher.help_text %}<small style="color:#6b7280;">{{ form.publisher.help_text }}</small>{% endif %}
+      {{ form.publisher.errors }}
+    </div>
+
+    <div>
+      <label for="id_content" style="display:block; font-weight:600;">Content</label>
+      {{ form.content }}
+      {{ form.content.errors }}
+    </div>
+  </div>
+
+  <div style="margin-top:1rem; display:flex; gap:.5rem;">
+    <button type="submit" class="btn btn-primary">{{ action }}</button>
+    {% if newsletter %}
+      <a href="{% url 'newsletter_detail' newsletter.pk %}" class="btn btn-secondary">Cancel</a>
+    {% else %}
+      <a href="{% url 'newsletter_list' %}" class="btn btn-secondary">Cancel</a>
+    {% endif %}
+  </div>
+</form>
+{% endblock %}

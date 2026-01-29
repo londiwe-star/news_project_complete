@@ -1,0 +1,14 @@
+{% extends 'base.html' %}
+
+{% block title %}Delete Newsletter{% endblock %}
+
+{% block content %}
+<h1 style="font-size: 1.5rem; font-weight:700; margin-bottom: .5rem;">Delete Newsletter</h1>
+<p>Are you sure you want to delete "{{ newsletter.title }}"?</p>
+
+<form method="post" style="margin-top:1rem; display:flex; gap:.5rem;">
+  {% csrf_token %}
+  <button type="submit" class="btn btn-danger">Yes, Delete</button>
+  <a href="{% url 'newsletter_detail' newsletter.pk %}" class="btn btn-secondary">Cancel</a>
+</form>
+{% endblock %}

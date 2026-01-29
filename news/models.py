@@ -79,7 +79,22 @@ class CustomUser(AbstractUser):
         
         super().save(*args, **kwargs)
         
+        # Ensure superusers default to editor role and permissions
+        if self.is_superuser and self.role != 'editor':
+            # Update role without recursion and sync group permissions
+            CustomUser.objects.filter(pk=self.pk).update(role='editor')
+            self.role = 'editor'
+        
         if is_new or (old_role and old_role != self.role):
+            # Clear incompatible fields when role changes per specifications
+            if self.role == 'journalist':
+                # Reader fields should be None/empty
+                self.subscribed_publishers.clear()
+                self.subscribed_journalists.clear()
+            elif self.role == 'reader':
+                # Journalist fields should be None/empty
+                self.affiliated_publishers.clear()
+
             self.assign_to_group()
 
     def assign_to_group(self):
@@ -90,11 +105,20 @@ class CustomUser(AbstractUser):
         # Get or create the appropriate group and assign user
         group_name = self.get_role_display()
         group, created = Group.objects.get_or_create(name=group_name)
-        
-        if created:
-            self.set_group_permissions(group, self.role)
+        # Always ensure group permissions are synced to the latest definition
+        self.set_group_permissions(group, self.role)
         
         self.groups.add(group)
+
+    @property
+    def independent_articles(self):
+        """Articles authored by this user without a publisher (independent)."""
+        return self.articles.filter(publisher__isnull=True)
+
+    @property
+    def independent_newsletters(self):
+        """Newsletters authored by this user without a publisher (independent)."""
+        return self.newsletters.filter(publisher__isnull=True)
 
     @staticmethod
     def set_group_permissions(group, role):
@@ -104,6 +128,7 @@ class CustomUser(AbstractUser):
         try:
             article_ct = ContentType.objects.get(app_label='news', model='article')
             newsletter_ct = ContentType.objects.get(app_label='news', model='newsletter')
+            publisher_ct = ContentType.objects.get(app_label='news', model='publisher')
             
             if role == 'reader':
                 # Readers can only view articles and newsletters
@@ -112,19 +137,32 @@ class CustomUser(AbstractUser):
                     codename__startswith='view_'
                 )
             elif role == 'editor':
-                # Editors can view, change, and delete articles and newsletters
-                permissions = Permission.objects.filter(
-                    content_type__in=[article_ct, newsletter_ct],
-                    codename__in=[
-                        'view_article', 'change_article', 'delete_article',
-                        'view_newsletter', 'change_newsletter', 'delete_newsletter'
-                    ]
+                # Editors can view, update, and delete articles and newsletters (+approve for articles)
+                article_perms = Permission.objects.filter(
+                    content_type=article_ct,
+                    codename__in=['view_article', 'change_article', 'delete_article', 'approve_article']
                 )
+                newsletter_perms = Permission.objects.filter(
+                    content_type=newsletter_ct,
+                    codename__in=['view_newsletter', 'change_newsletter', 'delete_newsletter']
+                )
+                # Keep publisher management enabled for editors (for publisher CRUD UI)
+                publisher_perms = Permission.objects.filter(
+                    content_type=publisher_ct,
+                    codename__in=['add_publisher', 'view_publisher', 'change_publisher', 'delete_publisher']
+                )
+                permissions = list(article_perms) + list(newsletter_perms) + list(publisher_perms)
             elif role == 'journalist':
                 # Journalists can create, view, change, and delete articles and newsletters
-                permissions = Permission.objects.filter(
-                    content_type__in=[article_ct, newsletter_ct]
+                article_perms = Permission.objects.filter(
+                    content_type=article_ct,
+                    codename__in=['add_article', 'view_article', 'change_article', 'delete_article']
                 )
+                newsletter_perms = Permission.objects.filter(
+                    content_type=newsletter_ct,
+                    codename__in=['add_newsletter', 'view_newsletter', 'change_newsletter', 'delete_newsletter']
+                )
+                permissions = list(article_perms) + list(newsletter_perms)
             else:
                 permissions = []
             

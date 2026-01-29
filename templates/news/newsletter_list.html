@@ -1,0 +1,41 @@
+{% extends 'base.html' %}
+
+{% block title %}Newsletters - News Application{% endblock %}
+
+{% block content %}
+<h1 style="font-size: 2.5rem; font-weight: 700; margin-bottom: 2rem;">Newsletters</h1>
+
+{% if user.is_authenticated and user.role == 'journalist' %}
+  <div style="margin-bottom: 1rem;">
+    <a href="{% url 'newsletter_create' %}" class="btn btn-primary" style="padding: 0.5rem 1rem; font-size: 0.875rem;">Create Newsletter</a>
+  </div>
+{% endif %}
+
+{% if newsletters %}
+  <div style="display: grid; gap: 1rem;">
+    {% for nl in newsletters %}
+      <div class="card" style="padding: 1rem;">
+        <h2 style="font-size: 1.25rem; margin-bottom: 0.25rem;">
+          <a href="{% url 'newsletter_detail' nl.pk %}" style="text-decoration: none; color: #1a1a1a;">{{ nl.title }}</a>
+        </h2>
+        <p style="color: #6b7280; font-size: 0.875rem; margin-bottom: 0.5rem;">
+          By <a href="{% url 'journalist_profile' nl.author.pk %}" style="color: #2563eb;">{{ nl.author.get_full_name|default:nl.author.username }}</a>
+          {% if nl.publisher %}
+            • <a href="{% url 'publisher_detail' nl.publisher.pk %}" style="color: #2563eb;">{{ nl.publisher.name }}</a>
+          {% else %}
+            • Independent
+          {% endif %}
+          {% if nl.is_sent %}
+            • Sent {{ nl.sent_at|date:"M d, Y" }}
+          {% else %}
+            • Draft
+          {% endif %}
+        </p>
+        <p style="color: #4b5563;">{{ nl.content|truncatewords:30 }}</p>
+      </div>
+    {% endfor %}
+  </div>
+{% else %}
+  <p style="text-align: center; color: #6b7280; padding: 2rem;">No newsletters found.</p>
+{% endif %}
+{% endblock %}

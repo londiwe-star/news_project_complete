@@ -5,9 +5,12 @@
 {% block content %}
 <h1 style="font-size: 2.5rem; font-weight: 700; margin-bottom: 2rem;">My Articles</h1>
 
-<div style="margin-bottom: 2rem;">
+<div style="margin-bottom: 2rem; display:flex; gap:.5rem; flex-wrap:wrap;">
     <a href="{% url 'article_create' %}" class="btn btn-primary">Create New Article</a>
-</div>
+    <a href="{% url 'newsletter_create' %}" class="btn btn-secondary">Create Newsletter</a>
+    <a href="{% url 'newsletter_list' %}" class="btn">View My Newsletters</a>
+    <a href="{% url 'article_list' %}" class="btn">View All Articles</a>
+  </div>
 
 {% if articles %}
     <div style="display: grid; gap: 1.5rem;">
@@ -48,6 +51,12 @@
                     <a href="{% url 'article_detail' article.pk %}" class="btn btn-primary" style="padding: 0.5rem 1rem; font-size: 0.875rem;">View</a>
                     <a href="{% url 'article_update' article.pk %}" class="btn btn-secondary" style="padding: 0.5rem 1rem; font-size: 0.875rem;">Edit</a>
                     <a href="{% url 'article_delete' article.pk %}" class="btn btn-danger" style="padding: 0.5rem 1rem; font-size: 0.875rem;">Delete</a>
+                    {% if not article.is_approved and not article.publisher %}
+                        <form action="{% url 'article_publish' article.pk %}" method="post" style="display:inline; margin:0;" onsubmit="return confirm('Publish this article now?');">
+                            {% csrf_token %}
+                            <button type="submit" class="btn btn-success" style="padding: 0.5rem 1rem; font-size: 0.875rem;">Publish</button>
+                        </form>
+                    {% endif %}
                 </div>
             </div>
         {% endfor %}

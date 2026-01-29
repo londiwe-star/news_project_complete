@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block title %}Confirm Logout{% endblock %}
+
+{% block content %}
+<div class="card">
+  <h1 class="card-title">Confirm Logout</h1>
+  <p>Are you sure you want to log out?</p>
+  <form method="post" action="{% url 'logout' %}" style="margin-top:1rem;">
+    {% csrf_token %}
+    <button type="submit" class="btn btn-danger">Logout</button>
+    <a href="{% url 'home' %}" class="btn btn-secondary" style="margin-left:0.5rem;">Cancel</a>
+  </form>
+</div>
+{% endblock %}

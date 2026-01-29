@@ -52,9 +52,18 @@
         </div>
     {% endif %}
     
-    {% if user.is_authenticated and user.role == 'editor' %}
-        <div style="margin-top: 3rem; padding-top: 2rem; border-top: 2px solid #e5e7eb;">
-            <a href="{% url 'article_approve' article.pk %}" class="btn btn-primary">Review Article</a>
+    {% if user.is_authenticated and can_moderate and is_pending %}
+        <div style="margin-top: 3rem; padding-top: 2rem; border-top: 2px solid #e5e7eb; display:flex; gap:1rem;">
+            <form action="{% url 'article_moderate' article.pk %}" method="post" onsubmit="return confirm('Approve this article?');">
+                {% csrf_token %}
+                <input type="hidden" name="action" value="approve" />
+                <button type="submit" class="btn btn-primary">Approve</button>
+            </form>
+            <form action="{% url 'article_moderate' article.pk %}" method="post" onsubmit="return confirm('Reject and keep as pending?');">
+                {% csrf_token %}
+                <input type="hidden" name="action" value="reject" />
+                <button type="submit" class="btn btn-danger">Reject</button>
+            </form>
         </div>
     {% endif %}
 </article>

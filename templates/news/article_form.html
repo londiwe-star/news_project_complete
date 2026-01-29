@@ -5,6 +5,11 @@
 {% block content %}
 <div style="max-width: 800px; margin: 0 auto;">
     <h1 class="card-title">{{ action }} Article</h1>
+    {% if no_affiliations %}
+    <div class="message info" style="margin-bottom:1rem;">
+        No publishers available. Please contact your editor to add your affiliation. For now, you can select from all publishers.
+    </div>
+    {% endif %}
     
     <form method="post" enctype="multipart/form-data" class="card">
         {% csrf_token %}
